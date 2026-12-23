@@ -1,0 +1,5 @@
+/* ================= v38 — "manter conectado" nos formulários de login ================= */
+.remember-row{display:flex;align-items:center;gap:9px;margin-top:12px;font-size:13.5px;font-weight:600;color:#43563f;cursor:pointer}
+.remember-row input{width:19px;height:19px;min-height:0;padding:0;accent-color:#12291e;flex-shrink:0}
+.security-box .remember-row{color:#a0b8a2;font-family:var(--mono);font-size:12px;letter-spacing:.05em;margin-top:2px}
+.security-box .remember-row input{accent-color:#e8f4e4}
