@@ -1,5 +1,5 @@
 /* ============================================================
-   Echo Valley — sincronização com o banco MySQL (InfinityFree)
+   Echo Valley — sincronização com o banco MySQL (hospedagem PHP com MySQL)
    ------------------------------------------------------------
    O portal guarda tudo em chaves "evp_*" do localStorage.
    Este arquivo roda ANTES de todos os outros scripts do portal e:
