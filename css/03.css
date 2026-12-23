@@ -1,0 +1,78 @@
+/* ================= EXPANSÃO v24 — MORADORES PLAYERS, FICHAS WHOGERE E GESTÃO DE NPCs ================= */
+.citizen-box textarea{padding:12px;border:1px solid #bfc2ab;outline:none;border-radius:3px;background:#fff;width:100%;font:inherit;resize:vertical;line-height:1.55}
+.citizen-box textarea:focus{border-color:var(--pine)}
+.acct-type{border:1px solid #cfc9a8;border-radius:4px;padding:14px 14px 10px;margin:14px 0 2px;background:#fdfcf8}
+.acct-type legend{font-size:11px;font-weight:800;letter-spacing:.1em;color:#49584a;text-transform:uppercase;padding:0 6px}
+.acct-opt{display:flex;gap:11px;align-items:flex-start;border:1px solid #ddd6bf;border-radius:4px;padding:12px 13px;margin:0 0 10px!important;cursor:pointer;background:#fff;transition:border-color .15s ease,background .15s ease}
+.acct-opt:hover{border-color:#96a58c}
+.acct-opt input{width:auto!important;min-height:0!important;margin-top:3px;accent-color:#12291e;flex-shrink:0}
+.acct-opt span{display:block}
+.acct-opt strong{display:block;color:#14231a;font-size:15px}
+.acct-opt small{display:block;color:#5c6257;line-height:1.55;margin-top:2px;font-size:13px}
+/* Ficha de personagem — papel timbrado */
+.ficha-paper{max-width:880px}
+.ficha-quote{font-family:var(--serif);font-style:italic;font-size:17.5px;color:#41503f;margin:10px 0 0;line-height:1.6}
+.ficha-intro{margin-top:16px}
+.ficha-intro p{margin:0 0 12px;line-height:1.8;color:#2c332a}
+.ficha-intro .seguir{border-top:1px dashed #cfc9a8;padding-top:12px}
+.ficha-intro .seguir strong{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:#7a5f14;margin-bottom:6px;text-transform:uppercase}
+.ficha-sec{margin-top:26px;border-top:2px solid #e0dac0;padding-top:16px}
+.ficha-sec>h3{margin:0 0 12px;font-family:var(--serif);font-weight:600;font-size:18.5px;color:#14231a}
+.ficha-sec>h3 .n{font-family:var(--mono);font-size:12px;color:#9a7d2e;letter-spacing:.1em;margin-right:8px}
+.ficha-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px 18px}
+.ficha-field{display:flex;flex-direction:column;gap:5px}
+.ficha-field.full{grid-column:1/-1}
+.ficha-field label{font-size:11px;font-weight:800;letter-spacing:.07em;color:#46523f;text-transform:uppercase}
+.ficha-field input,.ficha-field select,.ficha-field textarea{padding:11px 12px;border:1px solid #bfc2ab;border-radius:3px;background:#fff;font:inherit;font-size:15px;color:#23281e;min-height:46px;width:100%}
+.ficha-field textarea{min-height:84px;resize:vertical;line-height:1.6}
+.ficha-field input:focus,.ficha-field select:focus,.ficha-field textarea:focus{border-color:var(--pine);outline:none}
+.ficha-val{border-bottom:1px dashed #ddd6bf;padding:7px 2px 9px;color:#23281e;line-height:1.6;white-space:pre-wrap;min-height:34px}
+.ficha-val span{display:block;font-size:10.5px;font-weight:800;letter-spacing:.08em;color:#7a7460;text-transform:uppercase;margin-bottom:2px;font-family:var(--mono)}
+.ficha-info{color:#3c463a;line-height:1.75;font-size:14.5px}
+.ficha-info p{margin:0 0 10px}
+.ficha-info ul{margin:0 0 10px;padding-left:20px}
+.ficha-info li{margin-bottom:4px}
+.ficha-info .ab-name{font-family:var(--mono);font-size:12px;font-weight:700;letter-spacing:.1em;color:#7a5f14;text-transform:uppercase}
+.attrs-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+.attr-cell{display:flex;flex-direction:column;gap:5px;text-align:center}
+.attr-cell label{font-size:11px;font-weight:800;letter-spacing:.08em;color:#46523f}
+.attr-cell input{padding:10px 6px;border:1px solid #bfc2ab;border-radius:3px;background:#fff;font:inherit;font-family:var(--mono);font-size:17px;font-weight:700;text-align:center;color:#14231a;width:100%}
+.attr-cell .attr-val{font-family:var(--mono);font-size:20px;font-weight:700;color:#14231a;border:1px solid #d8d2bd;background:#f1ecdb;border-radius:3px;padding:8px 4px}
+.combat-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.combat-chip{border:1px solid #cfc9a8;background:#f1ecdb;border-radius:4px;padding:8px 13px;font-family:var(--mono);font-size:13px;color:#41503f}
+.combat-chip strong{color:#14231a;font-size:15px}
+.balance-note{margin:10px 0 0;font-size:12.5px;line-height:1.65;color:#41503f;background:#f7f3e3;border:1px dashed #cfc9a8;border-radius:4px;padding:8px 12px}
+.balance-note strong{color:#14231a}
+.check-list{display:grid;grid-template-columns:1fr 1fr;gap:7px 18px}
+.check-item{display:flex;gap:9px;align-items:flex-start;border:1px solid #e3ddc2;border-radius:4px;padding:9px 11px;background:#fff;cursor:pointer;font-size:14.5px;line-height:1.45;color:#2c332a}
+.check-item input{margin-top:2px;accent-color:#12291e;width:17px;height:17px;flex-shrink:0;cursor:pointer}
+.check-item.on{border-color:#9a7d2e;background:#fbf7e6}
+.check-limit-note{font-family:var(--mono);font-size:12px;color:#7a5f14;margin:8px 0 0}
+.check-read{font-size:14.5px;line-height:1.5;color:#2c332a;padding:5px 0;border-bottom:1px dashed #e3ddc2}
+.check-read .box{font-family:var(--mono);color:#7a5f14;margin-right:7px}
+.check-read.off{color:#8b8f80}
+.ficha-actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:26px;border-top:2px solid #e0dac0;padding-top:18px}
+.ficha-updated{font-family:var(--mono);font-size:12px;color:#7a7460}
+.ficha-msg{font-size:14px;font-weight:700}
+.ficha-msg.ok{color:#1d5c39}.ficha-msg.err{color:#9e1b32}
+.class-choice{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+.class-choice button{border:1.5px solid #12291e;background:#fbfaf5;color:#14231a;font-family:var(--serif);font-weight:600;font-size:18px;padding:18px 16px;border-radius:4px;min-height:64px;transition:background .15s ease,color .15s ease,transform .15s ease}
+.class-choice button:hover{background:#12291e;color:#f2efe7;transform:translateY(-2px)}
+.master-zone{margin-top:30px;border:2px solid #7c2e2e;border-radius:4px;background:#fdf3f0;padding:20px 22px}
+.master-zone>h3{margin:0 0 4px;font-family:var(--mono);font-size:15px;letter-spacing:.1em;color:#8a1f1f}
+.master-zone>p{margin:0 0 14px;color:#6e4a42;font-size:13.5px;line-height:1.6}
+/* Gestão de moradores (Central) */
+.res-list{display:flex;flex-direction:column;gap:10px;margin-top:14px}
+.res-item{border:1px solid #22402e;background:#08160d;border-radius:4px;padding:14px 16px;color:#d7e6d2}
+.res-item h3{margin:0 0 3px;color:#fff;font-size:16px;font-family:var(--serif)}
+.res-item p{margin:0;color:#93ad97;font-size:13px;font-family:var(--mono);line-height:1.6}
+.res-badge{display:inline-block;font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:.1em;padding:3px 8px;border-radius:999px;border:1px solid #3a5a42;color:#a9c4ab;margin-left:8px;vertical-align:2px}
+.res-badge.player{border-color:#c9ab54;color:#e8d48a}
+.res-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:11px}
+.res-actions button{background:transparent;border:1px solid #3a5a42;color:#c5dcc0;padding:9px 13px;border-radius:3px;font-weight:700;min-height:42px;font-size:13.5px}
+.res-actions button:hover{background:#12291e;color:#fff}
+.res-actions button.danger{border-color:#7c2e2e;color:#f0b4b4}
+.res-actions button.danger:hover{background:#2a0f0f}
+.res-form-paper{margin-top:18px}
+.res-form-paper .ficha-field label{color:#46523f}
+@media (max-width:700px){.ficha-grid,.check-list,.class-choice{grid-template-columns:1fr}.attrs-grid{grid-template-columns:repeat(3,1fr)}}
