@@ -1,6 +1,6 @@
 <?php
 /* ============================================================
-   Echo Valley — API do banco compartilhado (InfinityFree)
+   Echo Valley — API do banco compartilhado (hospedagem PHP com MySQL)
    Guarda as chaves "evp_*" do portal numa tabela MySQL
    (ev_store), para o mestre e os players verem os mesmos
    dados: contas, fichas, boletos, saldo, notícias, pets etc.
