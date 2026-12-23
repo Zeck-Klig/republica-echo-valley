@@ -1,0 +1,42 @@
+/* ================= EXPANSÃO v27 — GUIA RETRÁTIL, RÁDIO NA CENTRAL, CONTRASTE DO MESTRE, CONTA MESTRE DO MORADOR, PERFIS CLICÁVEIS E CORREÇÃO DO CADASTRO DE PLAYERS ================= */
+/* --- Guia rápido retrátil --- */
+#agentGuide h2{cursor:pointer}
+#agentGuide h2:focus-visible{outline:2px solid #c9ab54;outline-offset:3px}
+#agentGuide .guide-chev{float:right;font-family:var(--mono);font-size:12px;font-weight:700;letter-spacing:.06em;color:#c9ab54;border:1px solid #c9ab54;border-radius:4px;padding:4px 10px;margin-left:12px}
+.secure-guide.guide-collapsed{padding-bottom:14px}
+.secure-guide.guide-collapsed h2{margin-bottom:0}
+.secure-guide.guide-collapsed ol{display:none}
+/* --- Rádio oculta na sessão secreta (padrão) --- */
+body.secure-radio-off #radioPlayer{display:none}
+.secure-radio-toggle{background:transparent;border:1px solid #c9ab54;color:#e8d48a;padding:11px 15px;border-radius:4px;font-weight:800;min-height:48px;white-space:nowrap;cursor:pointer;font-family:var(--sans);font-size:14px}
+.secure-radio-toggle:hover{background:rgba(201,171,84,.15);color:#fff}
+/* --- Contraste: notas do agente dentro do papel claro --- */
+.personal-info .doc-paper p,.personal-info .doc-paper li,.personal-info .doc-paper dd,.personal-info .doc-paper .doc-body{color:#2a2f24}
+.personal-info .doc-paper h3.doc-h{color:#1d3a2a}
+/* --- Perfis clicáveis (estilo Netflix) na gestão de moradores --- */
+.profile-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(185px,1fr));gap:14px;margin-top:16px}
+.profile-card{display:flex;flex-direction:column;align-items:flex-start;gap:5px;background:#0a1f13;border:1px solid #2a4a35;border-radius:8px;padding:16px;color:#e8f4e4;text-align:left;cursor:pointer;font-family:var(--sans);width:100%}
+.profile-card:hover,.profile-card:focus-visible{border-color:#c9ab54;background:#0d2817}
+.profile-card.sel{border-color:#c9ab54;box-shadow:0 0 0 1px #c9ab54 inset}
+.profile-avatar{width:52px;height:52px;border-radius:50%;background:#c9ab54;color:#0a1a12;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:19px;font-family:var(--mono);flex-shrink:0}
+.profile-name{font-size:16.5px;font-weight:700;color:#fff;line-height:1.3}
+.profile-meta{font-size:12.5px;color:#8fae94;font-family:var(--mono);line-height:1.45;overflow-wrap:anywhere}
+.profile-saldo{margin-top:6px;font-size:13px;color:#a9c4ab}
+.profile-saldo strong{color:#ffd97a;font-family:var(--mono);font-size:14.5px}
+.profile-detail{margin-top:20px;background:#07130c;border:1px solid #2a4a35;border-radius:6px;padding:20px}
+.profile-detail-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.profile-detail-head h3{margin:0;color:#fff;font-size:20px;font-family:var(--serif)}
+.profile-detail-head .sp{flex:1}
+.profile-detail .info-item{border-bottom-color:#2a4a35}
+.profile-detail .info-item span{color:#8fae94}
+.profile-detail .info-item strong{color:#e8f4e4}
+.profile-detail h4{color:#fff;font-family:var(--mono);font-size:14px;letter-spacing:.04em;margin:20px 0 4px}
+.profile-detail p{color:#b9d4ba;line-height:1.65}
+.profile-detail .bank-tx{border-top-color:#2a4a35}
+.profile-detail .bank-tx .d{color:#d7e6d2}
+.profile-detail .bank-tx .d small{color:#8fae94}
+.profile-detail .bank-tx .v.in{color:#7fd79a}
+.profile-detail .bank-tx .v.out{color:#f0a3a3}
+/* --- Aviso de cadastro concluído --- */
+.reg-ok-note{background:#e7f2df;border:1px solid #9db98a;color:#22301f;border-radius:4px;padding:12px 14px;margin-bottom:16px;line-height:1.6;font-size:14.5px}
+.reg-ok-note.warn{background:#f7e8e0;border-color:#c98a7a;color:#4a241a}
