@@ -1,0 +1,1162 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#0a1a12" />
+<link rel="icon" href="data:," />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&family=Courier+Prime:wght@400;700&family=Allura&family=Caveat:wght@600;700&family=Dancing+Script:wght@600;700&family=Great+Vibes&family=Homemade+Apple&family=Kalam:wght@400;700&family=Sacramento&family=Shadows+Into+Light&display=swap" rel="stylesheet" />
+<title>Portal Oficial do Governo de Echo Valley</title>
+<script src="js/ev-chave.js"></script>
+<script src="js/00-sync.js"></script>
+
+<link rel="stylesheet" href="css/01.css" />
+</head>
+<body>
+<div class="app" id="app">
+  <header id="siteHeader">
+    <div class="topline"><span>REPÚBLICA DE ECHO VALLEY</span><span data-egg="topline" style="cursor:pointer">PORTAL OFICIAL · GOV.BR INTERNO</span></div>
+    <div class="brand">
+      <div class="seal" id="sealTrigger" role="button" tabindex="0" aria-label="Selo oficial de Echo Valley" title="Selo oficial de Echo Valley">✦</div>
+      <div>
+        <strong data-egg="brand" style="cursor:pointer">PORTAL OFICIAL DO GOVERNO</strong>
+        <span>Informação pública e serviços ao cidadão</span>
+      </div>
+    </div>
+    <div class="portal-menu-bar">
+      <button type="button" id="portalMenuToggle" class="side-toggle portal-toggle" aria-expanded="false" aria-controls="portalSidebar"><span class="burger" aria-hidden="true">☰</span><span>Menu do Portal</span></button>
+      <span class="portal-current">Você está em: <strong id="portalCurrentLabel">Início</strong></span>
+    </div>
+    <div class="side-backdrop hidden" id="portalBackdrop"></div>
+    <aside class="portal-sidebar" id="portalSidebar" aria-label="Menu lateral do portal">
+      <div class="side-head"><strong>PORTAL DE ECHO VALLEY</strong><button type="button" id="portalMenuClose" class="side-close" aria-label="Fechar menu do portal">✕</button></div>
+      <nav id="navbar" aria-label="Navegação principal">
+      <button data-page="home" class="active">Início</button>
+      <button data-page="government">Governo</button>
+      <button data-page="laws">Legislação</button>
+      <button data-page="services">Serviços</button>
+      <button data-page="transparency">Transparência</button>
+      <button data-page="news">Notícias</button>
+      <button data-page="blog">Blogs da Cidade</button>
+      <button data-page="vida">Trabalho, Lazer &amp; Compras</button>
+      <button data-page="map">Mapa da Cidade</button>
+      <button data-page="downloads">Downloads</button>
+      <button type="button" id="radioNavBtn" class="radio-nav" aria-label="Abrir o player da Voz da Cidade">♪ Rádio</button>
+      <button data-page="citizen" class="citizen-nav" id="citizenNavBtn">Área do Cidadão · Entrar</button>
+      <button id="restrictedNavBtn" class="restricted-nav hidden" data-page="restricted">Acesso Restrito</button>
+      </nav>
+      <p class="side-foot">REPÚBLICA DE ECHO VALLEY<br />Portal Oficial do Governo · Prefeitura</p>
+    </aside>
+  </header>
+
+  <div class="side-backdrop hidden" id="sideBackdrop"></div>
+  <aside class="central-sidebar" id="centralSidebar" aria-label="Menu lateral — seções da Central de Arquivos">
+    <div class="side-head"><strong>CENTRAL DE ARQUIVOS</strong><button type="button" id="sideMenuClose" class="side-close" aria-label="Fechar menu de seções">✕</button></div>
+    <p class="side-user" id="sideUserLine">Rede Governamental Segura</p>
+    <nav class="secure-tabs" role="tablist" aria-label="Seções da Central de Arquivos">
+    <button type="button" id="tabFiles" class="active" data-tab="files">Arquivos Secretos</button>
+    <button type="button" id="tabPersonal" data-tab="personal">Área Pessoal do Agente</button>
+    <button type="button" id="tabNotebook" data-tab="notebook">Caderno de Anotações</button>
+    <button type="button" id="tabAgents" data-tab="agents">Adicionar Agente</button>
+    <button type="button" id="tabResidents" data-tab="residents">Moradores &amp; Fichas</button>
+    <button type="button" id="tabStrange" data-tab="strange">Registros Estranhos</button>
+    <button type="button" id="tabEnigmas" data-tab="enigmas">Enigmas Profundos</button>
+    <button type="button" id="tabReport" data-tab="report">Enviar Relatório</button>
+    <button type="button" id="tabTeam" data-tab="team">Relatórios da Minha Equipe</button>
+    <button type="button" id="tabOrigin" data-tab="origin">A Origem</button>
+    <button type="button" id="tabRessuscitador" data-tab="ressuscitador">O Ressuscitador</button>
+    <button type="button" id="tabModels" data-tab="models">Modelos Operacionais</button>
+    <button type="button" id="tabWhogere" data-tab="whogere">Arquivo Whogere</button>
+    <button type="button" id="tabDownloads" data-tab="downloads">Downloads</button>
+    </nav>
+    <p class="side-foot">PROJETO WHORGOD · REDE INTERNA<br />777.777 kHz · GOV-4.17.09</p>
+  </aside>
+
+  <div id="secureTopbar" class="secure-topbar hidden"><span>REDE GOVERNAMENTAL SEGURA · PROJETO WHORGOD</span><span>777.777 kHz · GOV-4.17.09</span></div>
+
+  <main>
+    <div id="page-home" class="page">
+      <section class="hero">
+        <div>
+          <p class="eyebrow">Portal Governamental</p>
+          <h1>Serviços públicos em um único lugar.</h1>
+          <p>Consulte informações institucionais, legislação, notícias, serviços municipais e o mapa oficial de Echo Valley.</p>
+          <button class="primary" data-nav="services">Acessar serviços</button>
+          <button class="btn btn-ghost" style="margin-left:8px" data-nav="map">Ver mapa da cidade</button>
+        </div>
+        <div class="hero-card">
+          <span>COMUNICADO</span>
+          <strong>Portal Atualizado</strong>
+          <p>Novos documentos públicos, decretos e serviços municipais foram disponibilizados.</p>
+          <p class="radio-line" data-egg="heroradio" style="cursor:pointer">◉ VOZ DA CIDADE · 101,7 FM — AVISOS OFICIAIS A CADA HORA</p>
+        </div>
+      </section>
+
+            <section class="section art-strip" style="padding-top:0">
+        <div class="art-grid">
+          <figure class="art-card"><svg viewBox="0 0 200 130" role="img" aria-label="Ilustração do vale e da cidade de Echo Valley ao entardecer"><rect width="200" height="130" fill="#12291e"/><circle cx="164" cy="26" r="13" fill="#c9ab54"/><path d="M0 92 L46 58 L84 84 L122 50 L164 82 L200 64 L200 130 L0 130 Z" fill="#0a1a12"/><path d="M0 104 L60 78 L118 100 L200 84 L200 130 L0 130 Z" fill="#060f09"/><g fill="#e8d48a"><rect x="30" y="98" width="5" height="7"/><rect x="66" y="104" width="5" height="7"/><rect x="104" y="102" width="5" height="7"/><rect x="146" y="98" width="5" height="7"/></g><rect x="92" y="66" width="10" height="34" fill="#060f09"/><circle cx="97" cy="60" r="7" fill="none" stroke="#c9ab54" stroke-width="2"/><line x1="97" y1="60" x2="97" y2="54" stroke="#c9ab54" stroke-width="2"/><line x1="97" y1="60" x2="102" y2="63" stroke="#c9ab54" stroke-width="2"/></svg><figcaption>O vale ao entardecer — e a torre que nunca atrasa de dia.</figcaption></figure>
+          <figure class="art-card"><svg viewBox="0 0 200 130" role="img" aria-label="Ilustração da sede do Governo de Echo Valley"><rect width="200" height="130" fill="#1d3a2a"/><rect x="38" y="34" width="124" height="80" fill="#0d2013" stroke="#c9ab54" stroke-width="2"/><path d="M30 34 L100 12 L170 34 Z" fill="#0a1a12" stroke="#c9ab54" stroke-width="2"/><rect x="88" y="78" width="24" height="36" fill="#060f09"/><g fill="#e8d48a"><rect x="50" y="48" width="12" height="14"/><rect x="72" y="48" width="12" height="14"/><rect x="116" y="48" width="12" height="14"/><rect x="138" y="48" width="12" height="14"/></g><rect x="50" y="72" width="12" height="14" fill="#233d2b"/><rect x="138" y="72" width="12" height="14" fill="#233d2b"/><line x1="100" y1="12" x2="100" y2="2" stroke="#c9ab54" stroke-width="2"/><circle cx="100" cy="4" r="2.4" fill="#e06565"/></svg><figcaption>A sede do Governo — nem toda janela acende.</figcaption></figure>
+          <figure class="art-card"><svg viewBox="0 0 200 130" role="img" aria-label="Ilustração da torre de rádio de Echo Valley"><rect width="200" height="130" fill="#0d1f14"/><line x1="100" y1="118" x2="100" y2="26" stroke="#c9ab54" stroke-width="3"/><line x1="76" y1="118" x2="100" y2="66" stroke="#c9ab54" stroke-width="2"/><line x1="124" y1="118" x2="100" y2="66" stroke="#c9ab54" stroke-width="2"/><line x1="84" y1="48" x2="116" y2="48" stroke="#c9ab54" stroke-width="2"/><circle cx="100" cy="22" r="4" fill="#e06565"/><path d="M84 14 a22 22 0 0 1 32 0 M74 6 a34 34 0 0 1 52 0" stroke="#6cf2b0" stroke-width="2" fill="none" opacity=".7"/><path d="M0 118 H200" stroke="#33523c" stroke-width="3"/><g fill="#060f09"><rect x="18" y="96" width="26" height="22"/><rect x="156" y="92" width="30" height="26"/></g></svg><figcaption>A torre de transmissão — o ponto mais alto do vale.</figcaption></figure>
+          <figure class="art-card"><svg viewBox="0 0 200 130" role="img" aria-label="Ilustração da Biblioteca Pública de Echo Valley"><rect width="200" height="130" fill="#241d10"/><g fill="#0d2013" stroke="#8a6d2f" stroke-width="1.5"><rect x="22" y="22" width="34" height="92"/><rect x="62" y="22" width="34" height="92"/><rect x="102" y="22" width="34" height="92"/><rect x="142" y="22" width="34" height="92"/></g><g stroke="#c9ab54" stroke-width="1.4"><line x1="28" y1="40" x2="50" y2="40"/><line x1="28" y1="58" x2="50" y2="58"/><line x1="68" y1="40" x2="90" y2="40"/><line x1="108" y1="76" x2="130" y2="76"/><line x1="148" y1="58" x2="170" y2="58"/></g><rect x="104" y="30" width="30" height="42" fill="#04070a" stroke="#c9ab54" stroke-width="1.5"/><circle cx="119" cy="46" r="8" fill="none" stroke="#6cf2b0" stroke-width="1.6"/><line x1="119" y1="46" x2="119" y2="40" stroke="#6cf2b0" stroke-width="1.6"/><line x1="119" y1="46" x2="124" y2="49" stroke="#6cf2b0" stroke-width="1.6"/></svg><figcaption>A Biblioteca Pública — o acervo que escuta.</figcaption></figure>
+        </div>
+      </section>
+
+<section class="section" style="padding-top:6px">
+        <div class="section-head"><div><p class="eyebrow">Campanhas e avisos da cidade</p><h2>Echo Valley em ação</h2></div></div>
+        <div class="carousel" id="carousel" aria-label="Campanhas da cidade"></div>
+      </section>
+
+      <section class="section" style="padding-top:10px">
+        <div class="cards">
+          <button class="card" data-nav="government"><span class="card-icon">▣</span><h2>Governo</h2><p>Estrutura administrativa e órgãos públicos.</p><span class="arrow">→</span></button>
+          <button class="card" data-nav="laws"><span class="card-icon">§</span><h2>Legislação</h2><p>Leis, decretos e atos normativos.</p><span class="arrow">→</span></button>
+          <button class="card" data-nav="services"><span class="card-icon">□</span><h2>Serviços</h2><p>Serviços digitais e municipais para cidadãos.</p><span class="arrow">→</span></button>
+          <button class="card" data-nav="transparency"><span class="card-icon">◫</span><h2>Transparência</h2><p>Dados públicos e informações institucionais.</p><span class="arrow">→</span></button>
+        </div>
+      </section>
+
+      <section class="section" style="padding-top:0">
+        <div class="section-head"><div><p class="eyebrow">Vida na cidade</p><h2>Trabalho, Lazer &amp; Compras</h2></div><button class="btn btn-ghost" data-nav="vida">Abrir a área completa</button></div>
+        <p class="lead" style="margin-top:0">Trabalhe nos comércios do vale, jogue no fliperama, faça compras no mercado e monte suas gambiarras no Ferro-Velho do Zé.</p>
+        <div class="cards">
+          <button class="card" data-vida-goto="trabalho"><span class="card-icon">▤</span><h2>Carteira de Trabalho</h2><p>Empregos da cidade com mini-games, turnos e holerites pagos pelo Banco do Vale.</p><span class="arrow">→</span></button>
+          <button class="card" data-vida-goto="fliperama"><span class="card-icon">▣</span><h2>Fliperama Pixel Vale</h2><p>Cobrinha, memória e a vigília noturna na Praça do Comércio — fichas diárias e recordes por jogador.</p><span class="arrow">→</span></button>
+          <button class="card" data-vida-goto="mercado"><span class="card-icon">▦</span><h2>Mercado</h2><p>Comidas do Supermercado Bom Preço do Vale, pagas com o saldo e guardadas no seu inventário.</p><span class="arrow">→</span></button>
+          <button class="card" data-vida-goto="gambiarras"><span class="card-icon">♻</span><h2>Loja de Gambiarras</h2><p>Componentes e receitas do Ferro-Velho do Zé para montar as ferramentas gambiarras do vale.</p><span class="arrow">→</span></button>
+        </div>
+      </section>
+
+      <section class="section" style="padding-top:0">
+        <div class="section-head"><div><p class="eyebrow">Prefeitura de Echo Valley</p><h2>Serviços mais procurados</h2></div><button class="btn btn-ghost" data-nav="services">Todos os serviços</button></div>
+        <div class="svc-grid" id="homeSvcGrid"></div>
+      </section>
+
+      <section class="section mysteries-section" id="mysteriesSection">
+        <div class="section-head"><div><p class="eyebrow">Echo Valley: você notou?</p><h2>Mistérios da cidade</h2></div></div>
+        <p class="lead">Coisas que todo morador já viu, ouviu ou preferiu não comentar. Toque em um mistério para ler o que se sabe — e o que ninguém conseguiu explicar até hoje. Não é preciso login: esta página é pública, como a cidade.</p>
+        <div class="mystery-grid" id="mysteryGrid"></div>
+        <div class="mystery-panel hidden" id="mysteryPanel" role="region" aria-live="polite"></div>
+      </section>
+
+      <section class="news-band">
+        <div class="section">
+          <div class="section-head"><div><p class="eyebrow">Atualizações</p><h2>Notícias oficiais</h2></div><button class="btn btn-ghost" data-nav="news">Todas as notícias</button></div>
+          <div class="news-grid" id="homeNewsGrid"></div>
+          <div class="news-dot-row"><button type="button" class="news-dot" data-news-gate aria-label="·">·</button></div>
+        </div>
+      </section>
+    </div>
+
+    <div id="page-signal" class="page hidden">
+      <section class="content-page signal-page">
+        <button type="button" class="back" data-nav="home">← Voltar</button>
+        <p class="signal-quiet" aria-hidden="true">· · ·</p>
+        <div class="enigma-grid" id="enigmaGrid"></div>
+        <div id="enigmaFinal" class="enigma-final hidden"></div>
+      </section>
+    </div>
+
+    <div id="page-government" class="page hidden">
+      <section class="content-page">
+        <p class="eyebrow">Portal Oficial</p><h1>Governo</h1>
+        <p class="lead">Informações completas sobre a estrutura administrativa, ministérios e órgãos da República.</p>
+        <figure class="illus" data-illus="government"></figure>
+        <div class="accordion-list" id="accordion-government"></div>
+      </section>
+    </div>
+
+    <div id="page-laws" class="page hidden">
+      <section class="content-page">
+        <p class="eyebrow">Portal Oficial</p><h1>Legislação</h1>
+        <p class="lead">Consulta ao acervo legislativo, constitucional e normativo nacional.</p>
+        <div class="accordion-list" id="accordion-laws"></div>
+      </section>
+    </div>
+
+    <div id="page-services" class="page hidden">
+      <section class="content-page">
+        <p class="eyebrow">Prefeitura de Echo Valley</p><h1>Serviços</h1>
+        <p class="lead">Serviços públicos digitais, presenciais e municipais disponibilizados ao cidadão. Toque em um serviço para ver informações, passos e contatos.</p>
+        <figure class="illus" data-illus="services"></figure>
+        <div class="svc-grid" id="fullSvcGrid"></div>
+        <h2 style="margin:52px 0 0;color:#10243a;font-size:24px">Atendimento digital federal</h2>
+        <div class="accordion-list" id="accordion-services"></div>
+      </section>
+    </div>
+
+    <div id="page-service" class="page hidden">
+      <section class="content-page">
+        <button type="button" class="back" data-nav="services">← Voltar aos Serviços</button>
+        <p class="eyebrow" id="svcEyebrow">Serviço Municipal</p>
+        <h1 id="svcTitle">Serviço</h1>
+        <p class="lead" id="svcIntro"></p>
+        <div class="detail-grid">
+          <div class="detail-main" id="svcMain"></div>
+          <aside class="detail-side" id="svcSide"></aside>
+        </div>
+      </section>
+    </div>
+
+    <div id="page-transparency" class="page hidden">
+      <section class="content-page">
+        <p class="eyebrow">Portal Oficial</p><h1>Transparência</h1>
+        <p class="lead">Informações públicas detalhadas sobre administração financeira, contratos e orçamento.</p>
+        <div class="accordion-list" id="accordion-transparency"></div>
+      </section>
+    </div>
+
+    <div id="page-news" class="page hidden">
+      <section class="content-page">
+        <p class="eyebrow">Atualizações</p><h1>Notícias Oficiais</h1>
+        <p class="lead">Informação institucional publicada pelo Governo. Toque em uma notícia para ler o texto completo.</p>
+        <figure class="illus" data-illus="news"></figure>
+        <div class="filters">
+          <input type="search" id="newsSearch" placeholder="Buscar por título…" aria-label="Buscar notícias por título" />
+          <select id="newsCatSelect" aria-label="Filtrar por categoria"></select>
+        </div>
+        <div class="filter-chips" id="newsChips"></div>
+        <div class="news-grid" id="fullNewsGrid"></div>
+        <p class="empty-note hidden" id="newsEmpty">Nenhuma notícia encontrada com esse filtro.</p>
+        <div class="news-dot-row"><button type="button" class="news-dot" data-news-gate aria-label="·">·</button></div>
+      </section>
+    </div>
+
+    <div id="page-article" class="page hidden">
+      <article class="article">
+        <button type="button" class="back" id="articleBack">← Voltar às notícias</button>
+        <span class="chip" id="artCategory">Categoria</span>
+        <h1 id="artTitle">Título</h1>
+        <p class="meta" id="artMeta"></p>
+        <figure class="illus" data-illus="news"></figure>
+        <div class="article-body" id="artBody"></div>
+        <div class="article-nav">
+          <button type="button" id="artPrev"><small>← NOTÍCIA ANTERIOR</small><strong></strong></button>
+          <button type="button" id="artNext" class="next"><small>PRÓXIMA NOTÍCIA →</small><strong></strong></button>
+        </div>
+      </article>
+    </div>
+
+    <div id="page-campaign" class="page hidden">
+      <article class="article">
+        <button type="button" class="back" data-nav="home">← Voltar ao início</button>
+        <span class="chip" id="campTag">Campanha</span>
+        <h1 id="campTitle">Campanha</h1>
+        <p class="meta" id="campMeta"></p>
+        <div class="article-body" id="campBody"></div>
+      </article>
+    </div>
+
+    <div id="page-blog" class="page hidden">
+      <section class="content-page">
+        <p class="eyebrow">Vozes do Vale</p><h1>Blogs de Echo Valley</h1>
+        <p class="lead">O blog oficial do jornal da cidade, o blog da Voz da Cidade e os blogs dos moradores. Leia, comente, siga — e crie o seu.</p>
+        <div id="blogRoot"></div>
+        <p class="blog-ghost" aria-hidden="true">a frequência também lê você</p>
+        <div class="news-dot-row"><button type="button" class="news-dot" data-nav="eco" aria-label="·">·</button></div>
+      </section>
+    </div>
+
+    <div id="page-vida" class="page hidden">
+      <section class="content-page"><p class="eyebrow">Prefeitura de Echo Valley · Vida na cidade</p><h1>Trabalho, Lazer &amp; Compras</h1>
+      <p class="lead">Carteira de trabalho com turnos e holerites, o fliperama da Praça do Comércio, o mercado para encher a despensa e a loja de gambiarras do Ferro-Velho do Zé. Salários e compras passam pelo Banco do Vale; o que se compra e o que se monta vai para o inventário da sua ficha.</p>
+      <div class="vida-tabs" role="tablist">
+      <button type="button" data-vida-tab="trabalho">Carteira de Trabalho</button>
+      <button type="button" data-vida-tab="fliperama">Fliperama Pixel Vale</button>
+      <button type="button" data-vida-tab="mercado">Mercado</button>
+      <button type="button" data-vida-tab="gambiarras">Loja de Gambiarras</button>
+      </div><div id="vidaBody"></div></section>
+    </div>
+
+    <div id="page-eco" class="page hidden">
+      <section class="content-page eco-room">
+        <button type="button" class="back" data-nav="home">← Voltar ao início</button>
+        <p class="eyebrow">Sala de escuta</p>
+        <h1>Você encontrou a sala que não está no mapa do site.</h1>
+        <p class="lead">Não há nada aqui além de uma cadeira, um rádio desligado e o tempo que você levar para decidir ir embora.</p>
+        <p>Quem fica mais de um minuto costuma ouvir o zumbido. Quem fica mais de três, costuma anotar a hora. A hora, invariavelmente, é a mesma.</p>
+        <p class="eco-line">“A transmissão não estava transmitindo. Estava aguardando.”</p>
+        <p><button type="button" class="btn btn-ghost" id="ecoTapeBtn">Ouvir a fita deixada sobre a mesa</button></p>
+        <p class="eco-small">A fita é por sua conta. A sala não se responsabiliza por quem aperta o play.</p>
+      </section>
+    </div>
+
+    <div id="page-map" class="page hidden">
+      <section class="content-page">
+        <p class="eyebrow">Prefeitura de Echo Valley</p><h1>Mapa da Cidade</h1>
+        <p class="lead">Mapa oficial de Echo Valley: equipamentos públicos, igrejas, pontos turísticos, restaurantes e serviços da cidade. Arraste para navegar pelo mapa, use os botões +/&minus; ou a roda do mouse para aproximar, e toque em um ponto no mapa ou na lista para ver endereço, horário e descrição.</p>
+        <figure class="illus" data-illus="map"></figure>
+        <div class="filters">
+          <input type="search" id="mapSearch" placeholder="Buscar local pelo nome…" aria-label="Buscar local pelo nome" />
+        </div>
+        <div class="filter-chips" id="mapChips"></div>
+        <p class="map-count" id="mapCount" role="status"></p>
+        <div class="map-layout">
+          <div>
+            <div class="map-viewport" id="mapViewport" aria-label="Mapa interativo de Echo Valley — arraste para navegar, use os botões para aproximar ou afastar">
+              <div class="map-world" id="mapWorld">
+                <div id="mapArt"></div>
+                <div id="mapPins"></div>
+              </div>
+              <div class="map-ctrls">
+                <button type="button" id="mapZoomIn" aria-label="Aproximar mapa">+</button>
+                <button type="button" id="mapZoomOut" aria-label="Afastar mapa">&minus;</button>
+                <button type="button" id="mapReset" aria-label="Restaurar vista do mapa">&#8962;</button>
+              </div>
+              <div class="map-scale" data-egg="scale" style="cursor:pointer">ESCALA &middot; <span id="mapScaleVal">100%</span></div>
+            </div>
+            <div class="place-panel hidden" id="placePanel"></div>
+            <div id="placePlanWrap"></div>
+          </div>
+          <div class="place-list" id="placeList"></div>
+        </div>
+        <p class="empty-note hidden" id="mapEmpty">Nenhum local encontrado com esse filtro.</p>
+      </section>
+    </div>
+
+
+    <div id="page-downloads" class="page hidden">
+      <section class="content-page">
+        <p class="eyebrow">Prefeitura de Echo Valley</p>
+        <h1>Downloads · Biblioteca de Arquivos</h1>
+        <p class="dl-note" data-egg="shelf" style="cursor:pointer">A biblioteca guarda também o que não catalogou. Nem toda busca devolve o que se procura; algumas devolvem o que procurava por você.</p>
+        <p class="lead">Materiais de estudo, formulários, apostilas e relatórios públicos de Echo Valley, gerados pelo próprio portal para baixar de verdade. Use a busca para encontrar um arquivo pelo nome ou assunto.</p>
+        <div class="filters">
+          <input type="search" id="dlSearch" placeholder="Buscar arquivo pelo nome ou assunto…" aria-label="Buscar arquivos para download" />
+        </div>
+        <p class="map-count" id="dlCount" role="status"></p>
+        <div class="dl-list" id="dlList"></div>
+        <p class="empty-note hidden" id="dlEmpty">Nenhum arquivo encontrado com essa busca.</p>
+        <figure class="illus" data-illus="downloads"></figure>
+      </section>
+    </div>
+
+    <div id="page-citizen" class="page hidden">
+      <section class="content-page">
+        <p class="eyebrow">Prefeitura de Echo Valley</p>
+        <h1>Área do Cidadão</h1>
+        <p class="lead">Área comum dos moradores de Echo Valley: consulte seus dados cadastrais, endereço, contas, a planta da sua casa, documentos, família e veículo. Se ainda não tem cadastro, crie o seu ao lado — a conta é criada na hora e você já entra no painel.</p>
+        <div class="citizen-auth">
+          <div class="citizen-box">
+            <h2>Entrar</h2>
+            <p>Já é morador cadastrado? Entre com seu usuário e senha.</p>
+            <form id="citizenLoginForm">
+              <label for="citUser">Usuário</label>
+              <input type="text" id="citUser" placeholder="ex.: maria.silva" autocomplete="username" required />
+              <label for="citPass">Senha</label>
+              <input type="password" id="citPass" placeholder="••••••••" autocomplete="current-password" required />
+              <div id="citizenLoginError" class="citizen-error hidden">usuário ou senha incorretos</div>
+              <button type="submit" class="primary" style="margin-top:12px">ENTRAR NO MEU PAINEL</button>
+              <button type="button" class="pw-rec-link" data-pw-recover>Esqueci a senha / Recuperar senha</button>
+            </form>
+          </div>
+          <div class="citizen-box alt">
+            <h2>Criar conta · Cadastro</h2>
+            <p>Primeiro acesso? Preencha seus dados de morador para criar a conta.</p>
+            <form id="citizenRegisterForm">
+              <label for="regUser">Usuário (login)</label>
+              <input type="text" id="regUser" placeholder="ex.: nome.sobrenome" autocomplete="username" required />
+              <label for="regName">Nome completo</label>
+              <input type="text" id="regName" placeholder="Seu nome completo" autocomplete="name" required />
+              <div class="form-row">
+                <div><label for="regCpf">CPF</label><input type="text" id="regCpf" placeholder="000.000.000-00" required /></div>
+                <div><label for="regBirth">Data de nascimento</label><input type="date" id="regBirth" /></div>
+              </div>
+              <div class="form-row">
+                <div><label for="regPhone">Telefone</label><input type="tel" id="regPhone" placeholder="(00) 90000-0000" autocomplete="tel" /></div>
+                <div><label for="regEmail">E-mail</label><input type="email" id="regEmail" placeholder="voce@exemplo.com" autocomplete="email" required /></div>
+              </div>
+              <div class="form-row3">
+                <div><label for="regStreet">Rua / Avenida</label><input type="text" id="regStreet" placeholder="Rua…" required /></div>
+                <div><label for="regNumber">Número</label><input type="text" id="regNumber" placeholder="Nº" required /></div>
+                <div><label for="regCep">CEP</label><input type="text" id="regCep" placeholder="77000-000" required /></div>
+              </div>
+              <label for="regDistrict">Bairro</label>
+              <input type="text" id="regDistrict" placeholder="Bairro em Echo Valley" required />
+              <label for="regRg">RG</label>
+              <input type="text" id="regRg" placeholder="Ex.: EV-000.000" />
+              <div class="form-row">
+                <div><label for="regJob">Profissão</label><input type="text" id="regJob" placeholder="Sua profissão" /></div>
+                <div><label for="regWork">Local de trabalho</label><input type="text" id="regWork" placeholder="Onde você trabalha" /></div>
+              </div>
+              <label for="regIncome">Renda mensal</label>
+              <input type="text" id="regIncome" placeholder="Ex.: 2 salários mínimos" />
+              <label for="regRoutine">Rotina</label>
+              <textarea id="regRoutine" rows="3" placeholder="Sua rotina na cidade — uma atividade por linha"></textarea>
+              <fieldset class="acct-type">
+                <legend>Tipo de cadastro</legend>
+                <label class="acct-opt"><input type="radio" name="regType" value="comum" checked /><span><strong>Morador comum</strong><small>Cadastro padrão de morador de Echo Valley: dados, endereço, contas, planta da casa, documentos, família e veículo.</small></span></label>
+                <label class="acct-opt"><input type="radio" name="regType" value="player" /><span><strong>Moradores - Players</strong><small>Morador participante da campanha Whogere: além de tudo do morador comum, libera dentro do painel a seção <em>Minha Ficha de Personagem</em>, para escolher a classe e preencher a ficha ao longo da campanha.</small></span></label>
+              </fieldset>
+              <div class="avatar-picker" id="regAvatarPicker">
+                <span class="avatar-picker-label" id="regAvatarLabel">Foto de perfil</span>
+                <div class="avatar-current"><span class="avatar-preview" data-avatar-preview aria-hidden="true">?</span><p>Escolha uma foto pronta abaixo ou envie a sua. Ela aparece no seu perfil, no cartão do painel e na sua ficha. Dá para trocar depois, em Meus Dados.</p></div>
+                <div class="avatar-gallery" data-avatar-gallery role="group" aria-labelledby="regAvatarLabel"></div>
+                <label class="avatar-upload">Enviar minha própria imagem<input type="file" accept="image/*" data-avatar-upload /></label>
+                <input type="hidden" id="regAvatarValue" value="" />
+              </div>
+              <label for="regPass">Senha</label>
+              <input type="password" id="regPass" placeholder="Crie uma senha" autocomplete="new-password" required />
+              <div id="citizenRegisterError" class="citizen-error hidden"></div>
+              <button type="submit" class="primary" style="margin-top:12px">CRIAR CONTA E ENTRAR</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div id="page-citizen-panel" class="page hidden">
+      <section class="content-page">
+        <div class="citizen-head">
+          <div>
+            <p class="eyebrow">Área do Cidadão · Prefeitura de Echo Valley</p>
+            <h1 id="citizenWelcome">Meu Painel</h1>
+            <p class="lead" style="margin:0">Dados cadastrais, contas e informações do seu imóvel em Echo Valley.</p>
+          </div>
+          <button type="button" class="btn btn-ghost" data-action="citizen-logout">Sair da Área do Cidadão</button>
+        </div>
+        <div class="citizen-tabs" role="tablist" id="citizenTabs">
+          <button type="button" class="active" data-ctab="dados">Meus Dados</button>
+          <button type="button" data-ctab="caderno">Caderno de Anotações</button>
+          <button type="button" data-ctab="endereco">Meu Endereço</button>
+          <button type="button" data-ctab="contas">Minhas Contas</button>
+          <button type="button" data-ctab="planta">Planta da Casa</button>
+          <button type="button" data-ctab="documentos">Meus Documentos</button>
+          <button type="button" data-ctab="familia">Família</button>
+          <button type="button" data-ctab="veiculo">Veículo</button>
+          <button type="button" data-ctab="ficha" id="citizenTabFicha" class="hidden">Minha Ficha de Personagem</button>
+          <button type="button" data-ctab="boletos">Boletos</button>
+          <button type="button" data-ctab="beneficios">Benefícios</button>
+          <button type="button" data-ctab="vacinas">Vacinas</button>
+          <button type="button" data-ctab="consultas">Consultas Agendadas</button>
+          <button type="button" data-ctab="protocolos">Protocolos</button>
+        </div>
+        <div id="citizenPaneDados" class="citizen-pane"></div>
+        <div id="citizenPaneCaderno" class="citizen-pane hidden"></div>
+        <div id="citizenPaneEndereco" class="citizen-pane hidden"></div>
+        <div id="citizenPaneContas" class="citizen-pane hidden"></div>
+        <div id="citizenPanePlanta" class="citizen-pane hidden"></div>
+        <div id="citizenPaneDocumentos" class="citizen-pane hidden"></div>
+        <div id="citizenPaneFamilia" class="citizen-pane hidden"></div>
+        <div id="citizenPaneVeiculo" class="citizen-pane hidden"></div>
+        <div id="citizenPaneFicha" class="citizen-pane hidden"></div>
+        <div id="citizenPaneBoletos" class="citizen-pane hidden"></div>
+        <div id="citizenPaneBeneficios" class="citizen-pane hidden"></div>
+        <div id="citizenPaneVacinas" class="citizen-pane hidden"></div>
+        <div id="citizenPaneConsultas" class="citizen-pane hidden"></div>
+        <div id="citizenPaneProtocolos" class="citizen-pane hidden"></div>
+      </section>
+    </div>
+
+    <div id="page-restricted" class="page hidden">
+      <section class="login-page">
+        <div class="security-box">
+          <div class="security-icon" aria-hidden="true">▣</div>
+          <p class="eyebrow">Rede Governamental Interna</p>
+          <h1>Acesso Restrito</h1>
+          <p>Esta área requer credenciais de agente autorizado.</p>
+          <form id="loginForm">
+            <label for="username">Identificação de Agente</label>
+            <input type="text" id="username" placeholder="Codinome ou ID" autocomplete="username" required />
+            <label for="password">Chave de Acesso</label>
+            <input type="password" id="password" placeholder="••••••••" autocomplete="current-password" required />
+            <div id="loginError" class="error hidden">Credenciais incorretas ou acesso negado.</div>
+            <div id="loginAttempts" class="attempts-counter" role="status" aria-live="polite">Tentativas restantes: <strong>3</strong></div>
+            <button type="submit" class="primary">AUTENTICAR</button>
+            <button type="button" class="pw-rec-link pw-rec-link-dark" data-pw-recover>Esqueci a senha / Recuperar senha</button>
+          </form>
+          <small>Sistema de Segurança Integrado • GOV-4.17.09</small>
+          <p class="freq-note">CANAL DE ACESSO MONITORADO · 777.777 kHz — FAIXA ANÔMALA (AM)<br />DIRETRIZ WHG-012: NÃO RESPONDA A TRANSMISSÕES NÃO IDENTIFICADAS.</p>
+        </div>
+      </section>
+    </div>
+
+    <div id="page-secure" class="page hidden">
+      <div class="secure-shadows" aria-hidden="true"><i class="v1"></i><i class="v2"></i><i class="v3"></i><i class="v4"></i></div>
+      <section class="secure-page">
+        <div class="freq-strip" aria-hidden="true">
+          <div class="freq-block"><span class="freq-label">PROJETO WHORGOD · REDE INTERNA</span><span class="freq-value freq-trigger" id="freqTrigger" role="button" tabindex="0" title="Frequência Primeira — 777.777 kHz">777.777 kHz — FREQUÊNCIA PRIMEIRA · CANAL ZERO</span></div>
+          <div class="spectrum"><i style="height:32%"></i><i style="height:48%"></i><i style="height:38%"></i><i style="height:62%"></i><i style="height:44%"></i><i style="height:70%"></i><i style="height:52%"></i><i style="height:84%"></i><i class="hot" style="height:100%"></i><i style="height:78%"></i><i style="height:56%"></i><i style="height:66%"></i><i style="height:42%"></i><i style="height:58%"></i><i style="height:36%"></i><i style="height:50%"></i><i style="height:64%"></i><i style="height:40%"></i><i style="height:54%"></i><i style="height:34%"></i><i style="height:60%"></i><i style="height:46%"></i><i style="height:72%"></i><i style="height:38%"></i><i style="height:52%"></i><i style="height:44%"></i><i style="height:58%"></i><i style="height:30%"></i></div>
+          <div class="freq-block right"><span class="freq-label">FAIXA ANÔMALA (AM) 530–1700 kHz · FAIXA MATERIAL (FM) 88–108 MHz</span><span class="freq-value warn" data-egg="vento" style="cursor:pointer">VENTO ESCURO: SOB OBSERVAÇÃO</span></div>
+        </div>
+        <div class="crimson-watch hidden" aria-hidden="true"><div class="cw-in"><pre><span class="ce-art" id="crimsonEyeArtSmall"></span></pre><span data-egg="canalzero" style="cursor:pointer">CANAL ZERO · OBSERVAÇÃO CONTÍNUA</span></div></div>
+        <div class="secure-header">
+          <div>
+            <p class="eyebrow">Rede Governamental Segura</p>
+            <h1>Central de Arquivos</h1>
+            <p>Usuário: <b id="agentName">-</b> · Divisão: <b id="agentDivision">-</b> · Clearance: <b id="agentClearance">-</b></p>
+          </div>
+          <button type="button" data-action="logout">Encerrar Sessão</button>
+        </div>
+        <div id="omegaExceptionBanner" class="omega-banner hidden" role="status"><strong>EXCEÇÃO ÔMEGA ATIVA — agente.exemplo (Félix Blackwood)</strong> · Exceção Ômega — acesso concedido por envolvimento direto na descoberta da Frequência Primeira. Mesmo com clearance 6, este agente vê e abre os documentos WHG-007 a WHG-012 (ULTRASSECRETO / NÍVEL ÔMEGA, nível 7). Para todos os outros agentes, documento acima do clearance continua bloqueado.</div>
+        <div id="masterBanner" class="master-banner hidden" role="status"><strong>ACESSO TOTAL — MESTRE · REMOVIDO (Zeck Kliglinton)</strong> · Mestre / Administrador do Sistema · Clearance 7 (acesso total). Este perfil vê TODOS os documentos (WHG-001 a WHG-012, Arquivo Whogere, Registros Estranhos e Modelos Operacionais), TODOS os relatórios de TODOS os agentes, TODAS as partes do mapa da sede e TODAS as abas da Central — sem bloqueio por clearance.</div>
+        <figure class="illus illus-dark" data-illus="central" style="margin-top:22px"></figure>
+
+        <div class="secure-guide" id="agentGuide">
+          <h2>Guia rápido do agente</h2>
+          <ol>
+            <li id="guideFilesLi"><strong>Arquivos Secretos</strong> mostra os documentos do seu clearance.</li>
+            <li><strong>Exceção Ômega (só agente.exemplo):</strong> Félix Blackwood, mesmo com clearance 6, vê e abre os WHG-007 a WHG-012 (nível 7, ULTRASSECRETO / NÍVEL ÔMEGA) — Exceção Ômega — acesso concedido por envolvimento direto na descoberta da Frequência Primeira. Para todos os outros agentes, documento acima do clearance fica bloqueado e clicar nele dispara a detecção.</li>
+            <li><strong>Adicionar Agente</strong> cria um agente novo com a senha mestra.</li>
+            <li><strong>Registros Estranhos</strong> fica nesta aba, ao lado de Adicionar Agente.</li>
+            <li><strong>Enigmas Profundos</strong> é a versão interna dos sinais de Echo Valley.</li>
+            <li><strong>Enviar Relatório</strong> insere um relatório seu na Central: só você e o seu chefe direto conseguem vê-lo.</li>
+            <li><strong>Relatórios da Minha Equipe</strong> mostra a hierarquia e os relatórios dos agentes subordinados diretamente a você. Clearance libera documentos; hierarquia libera pessoas.</li>
+            <li><strong>A Origem</strong> reúne o que se sabe sobre a origem da frequência, as Respostas da Transmissão e a contagem regressiva.</li>
+            <li><strong>O Ressuscitador</strong> reúne a leitura do Dr. Arthur Vasconcelos sobre a máquina, a Frequência e os Substitutos.</li>
+            <li><strong>Modelos Operacionais</strong> são editáveis na tela: preencha o modelo, baixe o arquivo preenchido ou envie para o responsável da área (Médico → agente.exemplo · Incidentes → agente.exemplo · Inteligência → agente.exemplo · Operacional → agente.exemplo · Técnico → agente.exemplo). O envio só é visto pelo responsável e pelo chefe direto dele, além de você.</li>
+            <li><strong>Downloads</strong> tem os manuais oficiais dos aparelhos e da empresa — Sintonizador Serafim, aparelhos de medição, Ressuscitador, contenção, inteligência, procedimento médico, operacional e técnico.</li>
+            <li id="guideWhogereLi"><strong>Arquivo Whogere</strong> reúne, na íntegra, os Rituais do Religioso e do Ocultista (clearance 3), o Monstruário, as Entidades, o Ressuscitador e as Ferramentas (clearance 5). Documento acima do seu clearance fica bloqueado — e clicar nele dispara a detecção, como nos Arquivos Secretos.</li>
+            <li><strong>Mestre / Administrador do Sistema (REMOVIDO):</strong> perfil de ACESSO TOTAL — MESTRE. Vê todos os documentos, todos os relatórios de todos os agentes, todas as partes do mapa da sede e todas as abas, sem bloqueio por clearance. O Mestre não entra na hierarquia de comando: não é chefe direto de ninguém e ninguém é chefe direto dele.</li>
+          </ol>
+        </div>
+
+        <div class="central-menu-bar">
+          <button type="button" id="sideMenuToggle" class="side-toggle" aria-expanded="false" aria-controls="centralSidebar"><span class="burger" aria-hidden="true">☰</span><span>Seções da Central</span></button>
+          <span class="central-current">Você está em: <strong id="centralCurrentLabel">Arquivos Secretos</strong></span>
+        </div>
+
+        <div id="documentsView">
+          <div class="document-grid" id="documentGrid"></div>
+        </div>
+
+        <div id="modelsView" class="hidden">
+          <h2 style="color:#fff;font-family:var(--mono);letter-spacing:.03em;margin:28px 0 4px">Modelos Operacionais — preencher, baixar e enviar</h2>
+          <p style="color:#8fae94;margin:0;max-width:860px;line-height:1.7">Cada modelo abre já preenchido com o texto oficial em branco: edite direto na tela, baixe o arquivo com o seu texto, ou envie o relatório preenchido para o responsável da área. O envio vai para a caixa do responsável — só ele e o chefe direto dele (em cadeia) veem o que foi enviado, além de você.</p>
+          <div id="modelEditors" class="template-grid" style="max-width:860px"></div>
+          <h2 style="color:#fff;font-family:var(--mono);letter-spacing:.03em;margin:36px 0 4px">Caixa de modelos — enviados para você</h2>
+          <p style="color:#8fae94;margin:0 0 10px;max-width:860px;line-height:1.7">Relatórios de modelo endereçados a você, ou ao seu subordinado direto, aparecem aqui e em Arquivos Secretos.</p>
+          <div id="modelInbox" class="team-reports" style="max-width:860px"></div>
+        </div>
+
+        <div id="documentReader" class="document hidden">
+          <button type="button" class="back" id="docBackBtn" data-action="close-doc">← Voltar aos Arquivos</button>
+          <div id="docPaper" style="margin-top:18px"></div>
+        </div>
+
+        
+        <div id="agentsView" class="hidden">
+          <div class="doc-paper doc-paper--mini agent-paper">
+            <header class="doc-letterhead"><div class="doc-seal"><svg viewBox="0 0 120 120" role="img" aria-label="Selo oficial do Governo de Echo Valley"><circle cx="60" cy="60" r="57" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="60" cy="60" r="52.5" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="60" cy="60" r="33" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M60 40 L63.5 52 L76 52 L66 59.5 L69.5 72 L60 64.5 L50.5 72 L54 59.5 L44 52 L56.5 52 Z" fill="currentColor" opacity=".85"/><path d="M40 86 a28 9 0 0 1 40 0" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></div>
+            <div class="doc-org"><p class="doc-org-name">GOVERNO DE ECHO VALLEY</p><p class="doc-org-sub">Central de Arquivos · Cadastro de Agentes</p><p class="doc-org-lines">Rede interna · Formulário único de criação de agente</p></div>
+            <div class="doc-stamp stamp-model">CADASTRO<small>AGENTE</small></div></header>
+            <h3 class="doc-title" style="font-size:22px">Adicionar Agente</h3>
+            <p class="agent-paper-sub">Cadastro de novo agente na rede interna — este é o único formulário de criação de agente do portal. Para criar de fato, é obrigatório informar a <strong>Senha Mestra</strong> correta, além da identificação e da senha do perfil do novo agente.</p>
+            <form id="addAgentForm" class="agent-form agent-paper-form"><div class="ficha-grid">
+              <div class="ficha-field"><label for="naUser">Identificação de Agente (usuário) *</label><input type="text" id="naUser" placeholder="ex.: agente.exemplo" autocomplete="off" /></div>
+              <div class="ficha-field"><label for="naPass">Senha do perfil *</label><input type="password" id="naPass" placeholder="Senha de login do novo agente" autocomplete="new-password" /></div>
+              <div class="ficha-field"><label for="naName">Nome do agente</label><input type="text" id="naName" placeholder="ex.: Agente Gama" /></div>
+              <div class="ficha-field"><label for="naDivision">Divisão</label><input type="text" id="naDivision" placeholder="ex.: Operações Internas" /></div>
+              <div class="ficha-field"><label for="naClearance">Nível de clearance (1 a 7)</label><select id="naClearance"><option value="1">1</option><option value="2">2</option><option value="3" selected>3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option></select></div>
+              <div class="ficha-field"><label for="naBoss">Superior direto (hierarquia)</label><select id="naBoss"><option value="">Nenhum — sem superior direto</option></select></div>
+              <div class="ficha-field"><label for="naCode">Código Pessoal</label><input type="text" id="naCode" placeholder="ex.: G-1234" /></div>
+              <div class="ficha-field"><label for="naLoyalty">Lealdade</label><select id="naLoyalty"><option value="">A definir</option><option value="ao projeto">Ao projeto</option><option value="ao Félix">Ao Félix</option><option value="a si mesmo">A si mesmo</option></select></div>
+              <div class="ficha-field full"><label for="naSecret">Segredo</label><input type="text" id="naSecret" placeholder="O que este agente esconde dos colegas?" autocomplete="off" /></div>
+              <div class="ficha-field full"><label for="naMaster">Senha Mestra *</label><input type="password" id="naMaster" placeholder="Senha mestra de autorização" autocomplete="off" /></div>
+              </div>
+              <div id="addAgentMsg" class="agent-msg hidden" role="status" aria-live="polite"></div>
+              <div class="ficha-actions"><button type="submit" class="primary">CRIAR AGENTE</button></div>
+            </form>
+          </div>
+
+          <div class="personal-box" style="max-width:860px;margin-top:22px">
+            <h2 style="font-size:20px">Agentes cadastrados</h2>
+            <div id="agentList" class="agent-list"></div>
+          </div>
+
+          <div class="personal-box" style="max-width:860px;margin-top:22px">
+            <h2>Fichas de personagens — quem cerca o Félix</h2>
+            <p class="sub">Personagens já definidos na história — todos com acesso criado e ativo no sistema: login, clearance, código pessoal, divisão e superior direto registrados abaixo.</p>
+            <div class="char-grid">
+              <article class="char-card">
+                <h3>George</h3>
+                <span class="char-role">CIENTISTA · APARELHOS DE MEDIÇÃO DE FREQUÊNCIA</span>
+                <p>Cientista de estudo dos aparelhos de medição de frequência, de nível de controle menor. Desconfia do Félix — sem prova, por enquanto, mas desconfia.</p>
+                <div class="char-fields">Login / usuário: <strong>agente.exemplo</strong><br />Clearance: <strong>2</strong><br />Código pessoal: <strong>G-4412</strong><br />Divisão: <strong>Divisão de Medição de Frequência</strong><br />Superior direto: <strong>agente.exemplo</strong></div>
+              </article>
+              <article class="char-card">
+                <h3>Harry</h3>
+                <span class="char-role">AGENTE RECÉM-INTRODUZIDO</span>
+                <p>Agente recém-introduzido que recebeu por engano um relatório do Félix. No relatório, o Félix falava com uma pessoa desconhecida, dizendo que tinha pessoas mentindo na empresa.</p>
+                <div class="char-fields">Login / usuário: <strong>agente.exemplo</strong><br />Clearance: <strong>1</strong><br />Código pessoal: <strong>H-5523</strong><br />Divisão: <strong>Divisão de Operações Internas</strong><br />Superior direto: <strong>agente.exemplo</strong></div>
+              </article>
+              <article class="char-card">
+                <h3>Naila</h3>
+                <span class="char-role">AGENTE</span>
+                <p>Agente que trabalha para o Félix em segredo.</p>
+                <span class="hidden-link-badge">LIGAÇÃO OCULTA COM FÉLIX — NÃO VISÍVEL NO ORGANOGRAMA OFICIAL</span>
+                <div class="char-fields">Login / usuário: <strong>agente.exemplo</strong><br />Clearance: <strong>4</strong><br />Código pessoal: <strong>N-6634</strong><br />Divisão: <strong>Divisão de Experimentação</strong><br />Superior direto oficial: <strong>agente.exemplo</strong></div>
+              </article>
+            </div>
+            <div class="council-note">HIERARQUIA — TOPO: CONSELHO FUNDADOR (Aron · agente.exemplo · AR-0001 · Forest · agente.exemplo · FO-0002 · Gunther · agente.exemplo · GU-0003), os principais fundadores e cabeças da empresa e chefes diretos do diretor.omega → agente.exemplo → agente.exemplo, agente.exemplo, agente.exemplo, agente.exemplo, agente.exemplo e agente.exemplo (oficialmente); diretor.omega → agente.exemplo → agente.exemplo e agente.exemplo; diretor.omega → agente.exemplo → agente.exemplo, agente.exemplo e agente.exemplo; diretor.omega → agente.exemplo e agente.exemplo. Félix Blackwood (agente.exemplo) fica fora dessa linha oficial, sem subordinados. Responsáveis por área dos Modelos Operacionais: Médica — Dra. Marina Duarte (agente.exemplo) · Incidentes — Caio Ferraz (agente.exemplo) · Inteligência — Vera Lins (agente.exemplo) · Operacional — Tomás Ribeiro (agente.exemplo) · Técnico — Igor Salles (agente.exemplo).</div>
+          </div>
+
+        </div>
+
+        <div id="residentsView" class="hidden">
+          <h2 style="color:#fff;font-family:var(--mono);letter-spacing:.03em;margin:28px 0 4px">Moradores &amp; Fichas — Gestão do Mestre</h2>
+          <p style="color:#8fae94;margin:0;max-width:860px;line-height:1.7">Cadastro e manutenção dos moradores da cidade: os NPCs que o mestre cadastra, edita e atualiza — e as fichas de personagem dos moradores-players, com a Área do Mestre de cada ficha. Visível e editável somente pelo mestre (REMOVIDO).</p>
+          <div id="residentsRoot" style="margin-top:22px"></div>
+        </div>
+
+        <div id="strangeView" class="hidden">
+          <h2 style="color:#fff;font-family:var(--mono);letter-spacing:.03em;margin:28px 0 4px">Registros Estranhos</h2>
+          <p style="color:#8fae94;margin:0">Registros sem classificação definitiva, preservados conforme a Regra de Contradição do WHG/DOC. Não responder.</p>
+          <div id="strangeList" class="strange-list"></div>
+        </div>
+
+        <div id="enigmasView" class="hidden">
+          <div class="deep-enigmas-wrap">
+            <h2 style="color:#fff;font-family:var(--mono);letter-spacing:.03em;margin:28px 0 4px">Enigmas Profundos</h2>
+            <p>Versão interna dos sinais de Echo Valley. Aqui as sombras escondem mais, e as pistas citam o que os relatórios não dizem em voz alta. Erros aqui <strong>não</strong> disparam a detecção — o protocolo é outro: o sinal continua.</p>
+            <div class="decoder-box">
+              <h3>DECODIFICADOR — CIFRA DE WHOGERE</h3>
+              <p>A Cifra de Whogere é uma cifra de César com <strong>chave 7</strong> — a chave do 777: ao cifrar, cada letra anda <strong>7 posições para frente</strong> no alfabeto; ao decifrar, anda 7 para trás. Números e espaços ficam como estão. É com ela que se leem os textos cifrados que dormem fora daqui — e é dela que saem chaves que não estão escritas em nenhum vídeo.</p>
+              <div class="cipher-table" id="cipherTable" aria-label="Tabela da Cifra de Whogere"></div>
+              <form class="decoder-form" id="cipherForm">
+                <input type="text" id="cipherInput" placeholder="Cole o texto cifrado… ex.: CLUAVLZJBYV" autocomplete="off" aria-label="Texto cifrado para decifrar" />
+                <button type="submit">DECIFRAR</button>
+              </form>
+              <div class="cipher-output" id="cipherOutput" role="status" aria-live="polite"></div>
+              <p style="margin-top:12px;font-family:var(--mono);font-size:12.5px">Exemplo oficial da cifra: CLUAVLZJBYV → REMOVIDO</p>
+            </div>
+            <div class="enigma-grid" id="enigmaDeepGrid" style="grid-template-columns:1fr"></div>
+            <div id="enigmaDeepFinal" class="enigma-final hidden"></div>
+          </div>
+        </div>
+
+                <div id="originView" class="hidden">
+          <h2 style="color:#fff;font-family:var(--mono);letter-spacing:.03em;margin:28px 0 4px">A Origem — o que sabemos</h2>
+          <p style="color:#8fae94;margin:0;max-width:860px;line-height:1.7">Seção restrita da Central. O que está escrito aqui é a leitura atual do Projeto sobre de onde a frequência vem — separando o que foi descoberto do que ainda é hipótese.</p>
+          <div class="origin-box">
+            <h3>A ORIGEM — O QUE SABEMOS</h3>
+            <p>Alienígena, aqui, não quer dizer uma nave ou um povo com nome. Quer dizer que a frequência vem de <strong>seres incompreendidos</strong> — ou de <strong>matéria totalmente distorcida do conhecimento humano</strong>, algo que as nossas categorias ainda não alcançam.</p>
+            <p><strong>Tudo tem vida.</strong> Tudo te observa. Mas há <strong>um ser maior que observa tudo e todos</strong> — e todos os seres desconhecidos pelo ser humano respondem a ele.</p>
+            <p>A descoberta de Félix Blackwood, registrada na ficha dele, aponta na mesma direção: a frequência vinha de fora, e não se tratava de uma entidade maior, um deus único, mas sim de vários — os planetas, as estrelas e as coisas no espaço pareciam falar, pareciam vivas.</p>
+          </div>
+          <div class="countdown-box" role="status" aria-label="Contagem regressiva da campanha">
+            <div class="cd-label">CONTAGEM REGRESSIVA</div>
+            <div class="cd-value" data-egg="count" style="cursor:pointer">99</div>
+            <div class="cd-unit">DIAS</div>
+            <p class="cd-note">valor inicial da campanha — a definir</p>
+          </div>
+          <div class="origin-box">
+            <h3>RESPOSTAS DA TRANSMISSÃO</h3>
+            <p>A transmissão vai ser respondida diversas vezes depois que conseguirem contato ao longo da campanha — fazendo uma espécie de ameaças e uma contagem regressiva da vida humana. Cada resposta recebida deve ser registrada neste log, na ordem em que chegar.</p>
+            <div class="tx-log">
+              <article class="tx-item"><small>RESPOSTA 01 · REGISTRO INICIAL</small><p>“NÓS OUVIMOS A PERGUNTA QUE VOCÊS AINDA NÃO FIZERAM. A CONTAGEM JÁ COMEÇOU — E ELA NÃO CONTA PARA CIMA.”</p></article>
+              <article class="tx-item"><small>RESPOSTA 02 · REGISTRO INICIAL</small><p>“CADA DIA QUE PASSA É UM DIA A MENOS DE VIDA HUMANA NESTE CANAL. QUANDO A CONTAGEM ZERAR, NÓS NÃO VAMOS PRECISAR RESPONDER DE NOVO.”</p></article>
+            </div>
+            <p style="margin-top:14px;font-size:13.5px;color:#7d9a80">Os dois registros acima são o registro inicial da campanha. As próximas respostas entram aqui conforme o contato acontecer.</p>
+          </div>
+        </div>
+
+        <div id="ressuscitadorView" class="hidden">
+          <h2 style="color:#fff;font-family:var(--mono);letter-spacing:.03em;margin:28px 0 4px">O Ressuscitador</h2>
+          <p style="color:#8fae94;margin:0;max-width:860px;line-height:1.7">Seção restrita da Central, a partir da ficha do Dr. Arthur Vasconcelos, pesquisador-chefe do Ressuscitador. Conteúdo restrito à Divisão Médica e à Divisão de Pesquisa — não reproduzir fora da Central.</p>
+          <div class="origin-box">
+            <h3>O RESSUSCITADOR</h3>
+            <p>O Ressuscitador é uma máquina. Arthur foi um dos primeiros cientistas a perceber que os resultados do Ressuscitador <strong>não podiam ser explicados apenas como avanços médicos</strong>.</p>
+            <p>Ele acredita que existe uma <strong>relação entre a máquina e a Frequência</strong>.</p>
+            <p>Não acredita que os Substitutos sejam demônios. Também não acredita que sejam anjos. Para ele, <strong>são organismos. E organismos podem ser estudados.</strong></p>
+          </div>
+          <div class="origin-box">
+            <h3>O QUE ARTHUR SABE</h3>
+            <ul class="know-list">
+              <li>O Ressuscitador funciona.</li>
+              <li>Alguns pacientes retornaram diferentes.</li>
+              <li>Existem casos anteriores à criação da máquina.</li>
+              <li>A Frequência parece interferir nos resultados.</li>
+              <li>Alguns pacientes apresentam padrões semelhantes aos Substitutos.</li>
+            </ul>
+          </div>
+          <div class="origin-box">
+            <h3>AS CINCO ETAPAS — E ONDE ELAS FALHAM</h3>
+            <p>O procedimento oficial continua o mesmo, em cinco passos:</p>
+            <div class="steps-grid">
+              <div class="step-card"><span class="step-num">1</span><h4>Preparação</h4><p>O corpo na Câmara de Restauração, sensores na cabeça, no tórax e nos membros.</p></div>
+              <div class="step-card"><span class="step-num">2</span><h4>Diagnóstico</h4><p>O que falta, o que sobra, o que ainda responde.</p></div>
+              <div class="step-card"><span class="step-num">3</span><h4>Sincronização</h4><p>A Matriz Neural é alinhada ao organismo — é aqui que a Frequência entra, queira a equipe ou não.</p></div>
+              <div class="step-card step-card--fail"><span class="step-num">4</span><h4>Restauração</h4><p>Não interromper sem razão crítica.</p></div>
+              <div class="step-card"><span class="step-num">5</span><h4>Retorno</h4><p>Observar — e registrar o que voltou.</p></div>
+            </div>
+            <p class="step-note">O problema nunca esteve nos passos 1 e 2.</p>
+            <div class="step-alert">
+              <h4>Onde falha — o passo 4</h4>
+              <p>Está no passo 4: <strong>a máquina não pergunta o que falta. Ela completa.</strong> E completa com o que estiver ao alcance — do próprio corpo, de outro corpo na câmara ao lado, do que a Frequência sugerir naquele instante.</p>
+            </div>
+            <div class="step-alert step-alert--honest">
+              <h4>O passo honesto — o passo 5</h4>
+              <p>O passo 5 é o único honesto do protocolo: ele não promete que volta a mesma pessoa. Promete apenas que <em>algo</em> volta.</p>
+            </div>
+          </div>
+
+          <h2 style="color:#fff;font-family:var(--mono);letter-spacing:.03em;margin:40px 0 4px">Os Ressuscitados</h2>
+          <p style="color:#8fae94;margin:0;max-width:860px;line-height:1.7">Quem a máquina traz de volta — e como ela remonta quem volta errado. Levantamento da Divisão Médica (Helena Moraes) com revisão de contenção (Agente Martin), a partir dos registros de retorno da Ala do Ressuscitador.</p>
+
+          <article class="doc-paper doc-paper--mini" style="margin-top:22px;max-width:900px">
+            <header class="doc-letterhead"><div class="doc-seal"><svg viewBox="0 0 120 120" role="img" aria-label="Selo oficial do Governo de Echo Valley"><circle cx="60" cy="60" r="57" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="60" cy="60" r="52.5" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="60" cy="60" r="33" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M60 40 L63.5 52 L76 52 L66 59.5 L69.5 72 L60 64.5 L50.5 72 L54 59.5 L44 52 L56.5 52 Z" fill="currentColor" opacity=".85"/></svg></div>
+              <div class="doc-org"><p class="doc-org-name">REPÚBLICA DE ECHO VALLEY</p><p class="doc-org-sub">Governo do Estado · Projeto WHORGOD — Divisão Médica / Ressuscitador</p><p class="doc-org-lines">Documento oficial · Arquivo controlado · WHG/DOC</p></div>
+              <div class="doc-stamp stamp-secret">SECRETO<small>RESSUSCITADOR</small></div></header>
+            <h3 class="doc-title" style="font-size:22px">Como a máquina remonta quem volta errado</h3>
+            <div class="doc-body">
+              <p>A máquina trabalha com <strong>material disponível</strong>. Quando uma parte do corpo chega inutilizável — esmagada, queimada, ausente —, a Restauração não espera um doador nem fabrica uma cópia: ela <strong>troca</strong>. Usa tecido de reserva, usa estrutura de outro paciente em câmara vizinha, e, nos casos que a equipe menos gosta de registrar, usa <em>aquilo que a Sincronização trouxer</em>: matéria que imita a parte que falta sem ser a parte que falta. O retornado acorda inteiro. Inteiro não é o mesmo que igual.</p>
+              <p><strong>A deformidade é progressiva.</strong> No primeiro retorno, quase sempre são detalhes: cicatrizes que não seguem a lesão, uma simetria errada no rosto, dedos que dobram um pouco além. No segundo, mudam as proporções — um ombro mais alto, costelas a mais, a voz saindo de um ponto ligeiramente deslocado da garganta. Do terceiro retorno em diante, a equipe para de usar a palavra “paciente” nos corredores e passa a usar “retornado”: há retornados que mal parecem humanos, e que continuam se apresentando para o serviço mesmo assim, porque é o que os slides mandam fazer.</p>
+              <p><strong>A memória é a primeira baixa.</strong> A Matriz Neural guarda o corpo melhor do que guarda a pessoa. É comum o retornado acordar sem o próprio nome, sem a função, sem reconhecer o crachá que a Helena coloca na mão dele. Alguns recuperam as memórias em dias. Alguns recuperam memórias <em>erradas</em> — de outra casa, outra família, outra morte. E há os que acordam sabendo coisas que nunca viveram: são os casos que o Dr. Arthur cruza, em silêncio, com a ficha removida do Paciente 07.</p>
+              <p>Nos relatórios, a equipe classifica esses desfechos como <strong>retorno contaminado</strong>. Contaminado por quê, ninguém escreve. A palavra ficou.</p>
+            </div>
+            <footer class="doc-footer"><p class="doc-foot-note">Arquivo oficial — Sistema Documental WHG/DOC<br />Cópia controlada · Reprodução não autorizada</p><div class="doc-sign"><span class="sig-hand" style="font-family:'Great Vibes',cursive;font-size:30px;transform:rotate(-1deg);color:#233d2a">Helena Moraes</span><div class="line"></div><p>Dra. Helena Moraes<br />Divisão Médica — Pacientes Recuperados<br />Assinatura do responsável pelo documento</p></div></footer>
+          </article>
+
+          <div class="origin-box">
+            <h3>TIPOS DE RETORNO ERRADO</h3>
+            <div class="tipo-grid">
+              <div class="tipo-card"><h4>Troca</h4><p>Uma parte inutilizável é substituída pela parte correspondente de outro corpo. A parte funciona. Às vezes, funciona <em>demais</em>: há mãos trocadas que escrevem sozinhas durante o sono do retornado.</p></div>
+              <div class="tipo-card"><h4>Falta</h4><p>A parte não volta, e no lugar dela a máquina instala uma estrutura que imita a função sem imitar a forma: respiração por uma fenda que não é boca, visão por uma superfície que não é olho.</p></div>
+              <div class="tipo-card"><h4>Excesso</h4><p>O corpo volta com mais do que tinha: costelas, dentes, dedos, uma segunda sombra de batimento sob a primeira. O excesso nunca é removido; a máquina considera o serviço terminado.</p></div>
+              <div class="tipo-card"><h4>Fusão</h4><p>Dois organismos que estavam na mesma câmara, ou em câmaras sincronizadas, são remontados como um só. É o retorno mais estável dos errados — e o mais difícil de olhar. Ver “Os Companheiros”, abaixo.</p></div>
+              <div class="tipo-card"><h4>Eco</h4><p>O corpo volta íntegro e a pessoa volta <em>acompanhada</em>: memórias, hábitos e certezas de alguém que ela nunca conheceu. A equipe não sabe se o Eco é um passageiro ou um vazamento da Matriz. O Dr. Arthur sabe. Ele não registra.</p></div>
+              <div class="tipo-card"><h4>Oco</h4><p>O corpo volta íntegro, os exames voltam normais, e não há ninguém dentro. O Oco respira, pisca e responde ao nome com um segundo de atraso. É o tipo que mais se aproxima do que o Projeto chama de Substituto — e é o único tipo que o Agente Martin tem ordem de conter sem consultar ninguém.</p></div>
+            </div>
+          </div>
+
+          <div class="origin-box">
+            <h3>OS COMPANHEIROS — ANIMAIS FUNDIDOS AO RETORNADO</h3>
+            <p>A instituição sempre trabalhou com animais de serviço: cães de busca, de guarda e de companhia de plantão, treinados para circular na Ala do Ressuscitador sem reagir ao som da máquina. Quando um acidente atinge o tratador e o animal <strong>ao mesmo tempo, dentro do alcance da mesma câmara</strong>, a Restauração não distingue onde um organismo termina e o outro começa. Ela remonta <strong>um só</strong>.</p>
+            <p>O resultado conhecido: o retornado carrega o animal no próprio corpo — a cabeça e as patas do cão saindo do torso, o coração do animal batendo em ritmo próprio sob as costelas do humano. <strong>Os dois continuam conscientes.</strong> O humano fala, trabalha, assina o ponto. O animal fareja, sonha, reconhece pessoas — e percebe a Frequência <em>antes</em> do humano, sempre: quando o companheiro levanta a cabeça e encara uma parede vazia, a equipe registra o horário. Ele está ouvindo o que a sala ainda não ouviu.</p>
+            <p><strong>Protocolo dos Companheiros (Helena Moraes):</strong></p>
+            <ol class="proto-list">
+              <li>A ficha do retornado traz <strong>os dois nomes</strong> — separar os nomes nos documentos é proibido;</li>
+              <li><strong>Nunca separar os dois</strong> — não existe cirurgia para isso: a máquina fez um organismo só, e desfazer a fusão mata os dois;</li>
+              <li>O animal é alimentado, examinado e ouvido como paciente, não como sintoma;</li>
+              <li>Se um dos dois adoecer, os dois são internados;</li>
+              <li>Se o humano morrer de novo, o animal volta com ele — ou não volta ninguém.</li>
+            </ol>
+          </div>
+
+          <article class="doc-paper doc-paper--mini" style="margin-top:26px;max-width:900px">
+            <header class="doc-letterhead"><div class="doc-seal"><svg viewBox="0 0 120 120" role="img" aria-label="Selo oficial do Governo de Echo Valley"><circle cx="60" cy="60" r="57" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="60" cy="60" r="52.5" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="60" cy="60" r="33" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M60 40 L63.5 52 L76 52 L66 59.5 L69.5 72 L60 64.5 L50.5 72 L54 59.5 L44 52 L56.5 52 Z" fill="currentColor" opacity=".85"/></svg></div>
+              <div class="doc-org"><p class="doc-org-name">REPÚBLICA DE ECHO VALLEY</p><p class="doc-org-sub">Governo do Estado · Projeto WHORGOD — Divisão Médica / Ressuscitador</p><p class="doc-org-lines">Documento oficial · Arquivo controlado · WHG/DOC</p></div>
+              <div class="doc-stamp stamp-secret">SECRETO<small>ENTREVISTAS</small></div></header>
+            <h3 class="doc-title" style="font-size:22px">Protocolo de entrevista — registro de campo com os retornados</h3>
+            <div class="doc-body">
+              <p>Todo retornado é entrevistado em vídeo, em estilo de documentário de campo, <strong>antes</strong> de reassumir qualquer função — e de novo a cada retorno. A câmera fica sobre a mesa, sem operador visível; quem pergunta é sempre a mesma voz (Helena Moraes, ou quem ela designar), para que as respostas sejam comparáveis entre um retorno e outro. O objetivo declarado é acompanhar a memória. O objetivo real, registrado pelo Dr. Arthur, é outro: <strong>medir o quanto da pessoa ainda está respondendo</strong>.</p>
+              <p><strong>Perguntas fixas, nesta ordem:</strong> (1) “Qual é o seu nome?” (2) “Qual era a sua função antes do acidente?” (3) “Qual é a sua última memória?” (4) “O que você ouve quando a sala fica em silêncio?” (5) “Você quer voltar ao serviço?” — a entrevista é interrompida se o retornado responder à pergunta 4 <em>antes</em> de ela ser feita.</p>
+              <p><strong>Com os Companheiros, a entrevista é dupla.</strong> O animal também é filmado e “entrevistado”: a equipe registra para onde ele olha, quando ele se agita, quando ele se recusa a sair de perto de alguém da sala. As respostas do animal entram na ficha como declaração, com o mesmo peso das do humano — foi um companheiro que, rosnando para o canto vazio da sala de retorno por três entrevistas seguidas, fez a equipe descobrir a câmera cega da Ala.</p>
+              <p>Nenhuma gravação sai da Ala sem passar pelo Agente Martin. O que ele corta, ele corta sem cópia. O que ele deixa passar, ele deixa <em>porque</em> quer que alguém veja.</p>
+            </div>
+            <footer class="doc-footer"><p class="doc-foot-note">Arquivo oficial — Sistema Documental WHG/DOC<br />Cópia controlada · Reprodução não autorizada</p><div class="doc-sign"><span class="sig-hand" style="font-family:'Homemade Apple',cursive;font-size:20px;transform:rotate(-2deg);color:#1d2f57">Arthur Vasconcelos</span><div class="line"></div><p>Dr. Arthur Vasconcelos<br />Divisão de Pesquisa — Ressuscitador<br />Assinatura do responsável pelo documento</p></div></footer>
+          </article>
+
+          <div class="origin-box">
+            <h3>SLIDES DE REORIENTAÇÃO — O QUE O RETORNADO VÊ AO ACORDAR</h3>
+            <p>Quem acorda na Câmara de Restauração sem memória recebe a instituição de volta em quatro slides, projetados em loop na parede da sala de retorno até o retornado conseguir repeti-los em voz alta. É a primeira coisa que muitos deles “lembram”. A equipe médica chama de reorientação. A contenção chama de outra coisa, só fora do relatório.</p>
+            <div class="proj" id="ressuscitadorProjector">
+              <div class="proj-machine" aria-hidden="true"><span class="proj-reel"></span><span class="proj-reel proj-reel--b"></span><span class="proj-lamp"></span></div>
+              <div class="proj-beam" aria-hidden="true"></div>
+              <button type="button" class="proj-screen" id="projScreen" aria-label="Tela de projeção dos slides de reorientação. Clique para avançar o slide.">
+                <span class="proj-slide-num" id="projNum">SLIDE 1 / 4</span>
+                <span class="proj-slide-text" id="projText">VOCÊ É UM PACIENTE DO PROJETO WHORGOD</span>
+                <span class="proj-dust" id="projDust" aria-hidden="true"></span>
+                <span class="proj-vignette" aria-hidden="true"></span>
+              </button>
+              <div class="proj-controls">
+                <button type="button" class="proj-btn" id="projPrev">‹ Anterior</button>
+                <span class="proj-hint">Clique na tela ou use os botões e as setas do teclado para passar os slides</span>
+                <button type="button" class="proj-btn" id="projNext">Próximo ›</button>
+              </div>
+            </div>
+            <p style="margin-top:14px">A morte, para quem volta, vira um inconveniente administrativo: um acidente, um formulário, uma remontagem. O serviço não termina porque o corpo terminou. É essa a frase que nenhum slide diz — e que todo retornado aprende sozinho, geralmente no segundo retorno.</p>
+          </div>
+
+          <div class="origin-box">
+            <h3>FICHAS DOS RETORNADOS</h3>
+            <p>Quatro retornados estão fichados em <strong>Registros Estranhos</strong>, nesta Central: <strong>R-01, Otávio Reis</strong> (a Troca) · <strong>R-02, Marta e Brisa</strong> (a Fusão — os Companheiros) · <strong>R-03, o Homem da Máscara</strong> (retorno contaminado, quatro voltas) · <strong>R-04, Inácio</strong> (o Eco). Cada ficha registra o que ele lembra, o que perdeu, o que foi fundido ou trocado nele e quantas vezes voltou. Elas ficam ao lado da ficha removida do Paciente 07 — que continua sendo a primeira, e a única sem retornado para entrevistar.</p>
+          </div>
+
+          <div class="origin-box">
+            <h3>INSPIRAÇÃO — MATERIAL EXTERNO ARQUIVADO</h3>
+            <p>Registro de referência visual arquivado pela equipe do Ressuscitador como inspiração de tom e de horror corporal — soldados que a morte não dispensa, máquinas que remontam errado, companheiros que voltam junto. <strong>Não é documento do Projeto</strong> e nada nele é registro de Echo Valley:</p>
+            <p><a href="https://www.youtube.com/watch?v=Mfk4GZ2Z4XY" target="_blank" rel="noopener noreferrer" style="color:#e8d48a;font-weight:700">ERSATZ Short | Trench Dogs — Saint Greaver (YouTube)</a> · curta da série ERSATZ, arquivado como <em>inspiração</em> desta seção.</p>
+          </div>
+        </div>
+
+        <div id="whogereView" class="hidden">
+          <h2 style="color:#fff;font-family:var(--mono);letter-spacing:.03em;margin:28px 0 4px">Arquivo Whogere — Rituais, Monstruário, Entidades e Tecnologias</h2>
+          <p id="whogereIntro" style="color:#8fae94;margin:0;max-width:900px;line-height:1.7">Arquivo integral do Projeto, preservado sem resumo e sem reescrita, conforme a Regra de Contradição do WHG/DOC. Toque em uma subseção para ler o texto completo. Rituais exigem clearance 3; Monstruário, Entidades, Tecnologias e Ferramentas exigem clearance 5. Conteúdo acima do seu clearance fica bloqueado — e clicar nele dispara a detecção, como nos Arquivos Secretos.</p>
+          <div class="whogere-grid" id="whogereGrid"></div>
+          <div id="whogereReader" class="whogere-reader hidden">
+            <div class="whogere-art hidden" id="whogereArt"></div>
+            <div id="whogerePaper"></div>
+          </div>
+        </div>
+
+        <div id="reportView" class="hidden">
+          <div style="max-width:820px">
+            <h2 style="color:#fff;font-family:var(--mono);letter-spacing:.03em;margin:28px 0 4px">Enviar Relatório</h2>
+            <p style="color:#8fae94;margin:0 0 14px;max-width:760px;line-height:1.7">Insira um relatório novo na Central, a partir dos Modelos Operacionais, usando a folha oficial abaixo. Ele entra na lista de Arquivos Secretos com você como autor e fica salvo nesta sessão. Pela regra da hierarquia, só você e o seu chefe direto conseguem vê-lo.</p>
+            <div class="doc-paper doc-paper--mini report-sheet">
+              <header class="doc-letterhead"><div class="doc-seal" id="reportSeal"></div>
+                <div class="doc-org"><p class="doc-org-name">REPÚBLICA DE ECHO VALLEY</p><p class="doc-org-sub">Governo do Estado · Projeto WHORGOD — Central de Arquivos</p><p class="doc-org-lines">Relatório de agente · Formulário oficial · WHG/DOC</p></div>
+                <div class="doc-stamp stamp-secret">SECRETO<small>RELATÓRIO</small></div></header>
+              <h3 class="doc-title" style="font-size:23px;margin-top:16px">Relatório de Agente</h3>
+              <form id="reportForm">
+                <div class="mf-grid">
+                  <div class="mf-field"><label for="repType">Tipo de relatório (modelo operacional)</label>
+                    <select id="repType" class="mf-input"><option value="Técnico">Técnico</option><option value="Inteligência">Inteligência</option><option value="Operacional">Operacional</option><option value="Médico">Médico</option><option value="Incidente">Incidente</option></select></div>
+                  <div class="mf-field"><label for="repDate">Data</label>
+                    <input type="text" id="repDate" class="mf-input" placeholder="ex.: 09/12/2026" /></div>
+                  <div class="mf-field full"><label for="repTitle">Título *</label>
+                    <input type="text" id="repTitle" class="mf-input" placeholder="ex.: Registro de emissão — Setor 7" /></div>
+                  <div class="mf-field"><label for="repClass">Classificação</label>
+                    <select id="repClass" class="mf-input"><option value="RESTRITO">RESTRITO</option><option value="CONFIDENCIAL">CONFIDENCIAL</option><option value="SECRETO" selected>SECRETO</option><option value="ULTRASSECRETO">ULTRASSECRETO</option></select></div>
+                  <div class="mf-field"><label for="repClearance">Clearance necessário (1 a 7)</label>
+                    <select id="repClearance" class="mf-input"><option value="1">1</option><option value="2">2</option><option value="3" selected>3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option></select></div>
+                </div>
+                <label class="mf-sec"><span>Conteúdo do relatório *</span>
+                  <textarea id="repContent" class="mf-area" rows="7" placeholder="Escreva o relatório seguindo as seções do modelo escolhido (objetivo, dados, análise, conclusão…)"></textarea></label>
+                <div class="mf-annex"><span class="mf-label">Anexos</span>
+                  <input type="text" id="repAnexos" class="mf-input" placeholder="Liste os anexos: documentos, fotos, registros…" autocomplete="off" style="margin-top:7px" />
+                  <p>Espaço reservado aos anexos deste relatório, na ordem em que devem ser arquivados.</p></div>
+                <div id="reportMsg" class="agent-msg hidden" role="status" aria-live="polite"></div>
+                <button type="submit" class="primary">INSERIR RELATÓRIO NA CENTRAL</button>
+              </form>
+              <footer class="doc-footer"><p class="doc-foot-note">Arquivo oficial — Sistema Documental WHG/DOC<br />Cópia controlada · Reprodução não autorizada</p><div class="doc-sign"><div class="line"></div><p>Autor do relatório<br />Assinatura registrada em arquivo</p></div></footer>
+            </div>
+            <h2 style="margin-top:30px;font-size:20px;color:#fff;font-family:var(--serif)">Meus relatórios nesta sessão</h2>
+            <div id="myReportsList" class="team-reports"></div>
+          </div>
+        </div>
+
+        <div id="teamView" class="hidden">
+          <div class="org-box" style="margin-top:28px">
+            <h3>HIERARQUIA OFICIAL — DO TOPO À BASE</h3>
+            <ul>
+              <li><strong>Conselho Fundador</strong> — Aron · agente.exemplo · clearance 7 · AR-0001 — Forest · agente.exemplo · clearance 7 · FO-0002 — Gunther · agente.exemplo · clearance 7 · GU-0003 — os principais fundadores e cabeças da empresa · chefes diretos do Diretor Omega
+                <ul>
+                  <li><strong>Diretor Omega</strong> · diretor.omega · clearance 7
+                    <ul>
+                      <li><strong>Agente Beta</strong> · agente.exemplo · clearance 5
+                        <ul>
+                          <li><strong>Agente Alpha</strong> · agente.exemplo · clearance 3 · sem subordinados</li>
+                          <li><strong>George</strong> · agente.exemplo · clearance 2 · sem subordinados</li>
+                          <li><strong>Harry</strong> · agente.exemplo · clearance 1 · sem subordinados</li>
+                          <li><strong>Naila</strong> · agente.exemplo · clearance 4 · sem subordinados</li>
+                          <li><strong>Vera Lins</strong> · agente.exemplo · clearance 6 · Responsável pela Inteligência · sem subordinados</li>
+                          <li><strong>Rafael Nunes</strong> · agente.exemplo · clearance 3 · Comunicações · sem subordinados</li>
+                        </ul>
+                      </li>
+                      <li><strong>Dr. Arthur Vasconcelos</strong> · agente.exemplo · clearance 6
+                        <ul>
+                          <li><strong>Helena Moraes</strong> · agente.exemplo · clearance 3 · sem subordinados</li>
+                          <li><strong>Dra. Marina Duarte</strong> · agente.exemplo · clearance 5 · Responsável Médica · sem subordinados</li>
+                        </ul>
+                      </li>
+                      <li><strong>Agente Martin</strong> · agente.exemplo · clearance 5
+                        <ul>
+                          <li><strong>Caio Ferraz</strong> · agente.exemplo · clearance 4 · Responsável por Incidentes · sem subordinados</li>
+                          <li><strong>Lúcia Prado</strong> · agente.exemplo · clearance 3 · Arquivo Documental · sem subordinados</li>
+                          <li><strong>Beatriz Ramos</strong> · agente.exemplo · clearance 4 · Segurança de Campo · sem subordinados</li>
+                        </ul>
+                      </li>
+                      <li><strong>Tomás Ribeiro</strong> · agente.exemplo · clearance 4 · Responsável Operacional · sem subordinados</li>
+                      <li><strong>Igor Salles</strong> · agente.exemplo · clearance 5 · Responsável Técnico · sem subordinados</li>
+                    </ul>
+                  </li>
+                </ul>
+              </li>
+            </ul>
+            <p class="rule"><strong>Fora da linha oficial de comando:</strong> Félix Blackwood · agente.exemplo · clearance 6 · sem subordinados. <strong>Exceção Ômega — acesso concedido por envolvimento direto na descoberta da Frequência Primeira</strong> — mesmo com clearance 6, ele vê e abre os WHG-007 a WHG-012 (nível 7). A ligação oculta de Naila com o Félix não aparece neste organograma.</p>
+          </div>
+          <div id="teamContent"></div>
+        </div>
+
+
+        <div id="downloadsView" class="hidden">
+          <h2 style="color:#fff;font-family:var(--mono);letter-spacing:.03em;margin:28px 0 4px">Downloads · Biblioteca de Arquivos</h2>
+          <p style="color:#8fae94;margin:0;max-width:860px;line-height:1.7">Biblioteca de arquivos da Central. Além dos arquivos públicos, é só aqui dentro — com agente logado e clearance compatível — que existem os manuais do Projeto e os pôsteres das ferramentas. Fora da Central, esses arquivos não aparecem em lista, busca, prévia ou menção alguma.</p>
+          <div class="filters" style="margin-top:18px">
+            <input type="search" id="dlSearchSecure" placeholder="Buscar arquivo pelo nome ou assunto…" aria-label="Buscar arquivos para download na Central" style="background:#040a06;border-color:#2a4a35;color:#e8f4e4" />
+          </div>
+          <p class="map-count" id="dlCountSecure" role="status" style="color:#8fae94"></p>
+          <div class="dl-list dl-dark" id="dlListSecure"></div>
+          <p class="empty-note hidden" id="dlEmptySecure" style="color:#8fae94">Nenhum arquivo encontrado com essa busca.</p>
+          <h2 style="color:#fff;font-family:var(--mono);letter-spacing:.03em;margin:36px 0 4px">Manuais ilustrados das ferramentas — pôsteres para baixar</h2>
+          <p style="color:#8fae94;margin:0;max-width:860px;line-height:1.7">Fichas técnicas ilustradas dos aparelhos do Projeto: Whogerímetro, Sintonizador Serafim, Anemógrafo Escuro, Umbroscópio e Ressuscitador — com desenho do aparelho, passos de uso e avisos. Baixe cada um como imagem.</p>
+          <div class="poster-grid" id="posterGridSecure"></div>
+        </div>
+
+        <div id="personalView" class="hidden">
+          <div class="personal-box">
+            <div id="personalLocked">
+              <h2>Autenticação Pessoal</h2>
+              <p class="sub">Esta área é de acesso exclusivo do agente. Informe seu código pessoal.</p>
+              <form id="personalForm">
+                <label for="personalCodeInput">Código Pessoal</label>
+                <input type="password" id="personalCodeInput" placeholder="Ex: A-7741" autocomplete="off" />
+                <div id="personalError" class="error hidden">Código pessoal incorreto.</div>
+                <div id="personalAttempts" class="attempts-counter" role="status" aria-live="polite">Tentativas restantes: <strong>2</strong></div>
+                <button type="submit" class="primary">ACESSAR ÁREA PESSOAL</button>
+              </form>
+            </div>
+            <div id="personalUnlocked" class="hidden">
+              <h2 id="personalTitle">Área Pessoal</h2>
+              <div class="personal-info" id="personalInfo"></div>
+              <div id="signInboxSlot"></div>
+              <div id="hqMapPersonal"></div>
+              <button type="button" class="lock-btn" data-action="lock-personal">Bloquear área pessoal</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="notebookView" class="hidden">
+          <h2 style="color:#fff;font-family:var(--mono);letter-spacing:.03em;margin:28px 0 4px">Caderno de Anotações</h2>
+          <p style="color:#8fae94;margin:0;max-width:860px;line-height:1.7">Seção pessoal do agente, em nível próprio na Central: primeiro as suas notas rápidas, depois o seu caderno — capítulos e páginas, com textos longos, imagens, listas e marcadores. Cada agente vê somente o próprio caderno, vinculado ao seu login e salvo neste aparelho.</p>
+          <div id="agentNotesMount"></div>
+          <div id="agentNotebookMount" style="margin-top:28px"></div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div id="newsGateOverlay" class="news-gate-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="newsGateTitle">
+    <div class="news-gate-box" id="newsGatePanel">
+      <h2 id="newsGateTitle">Acesso</h2>
+      <form id="newsGateForm">
+        <label for="newsGatePass">Senha</label>
+        <input type="password" id="newsGatePass" autocomplete="off" />
+        <p class="news-gate-err" id="newsGateErr" role="status" aria-live="polite"></p>
+        <div class="news-gate-actions">
+          <button type="submit" class="primary">Entrar</button>
+          <button type="button" class="news-gate-cancel" data-news-gate-close>Cancelar</button>
+        </div>
+      </form>
+    </div>
+    <div class="news-gate-box hidden" id="newsAddPanel">
+      <h2>Nova notícia</h2>
+      <p class="ng-sub">A notícia entra no topo da lista do portal assim que for publicada.</p>
+      <form id="newsAddForm">
+        <label for="nnTitle">Título</label>
+        <input type="text" id="nnTitle" required maxlength="160" />
+        <label for="nnDate">Data</label>
+        <input type="text" id="nnDate" placeholder="DD/MM/AAAA" maxlength="10" />
+        <label for="nnCategory">Categoria</label>
+        <input type="text" id="nnCategory" list="nnCatList" required maxlength="40" />
+        <datalist id="nnCatList"></datalist>
+        <label for="nnBody">Texto da notícia</label>
+        <textarea id="nnBody" required placeholder="Escreva o texto completo. Separe os parágrafos com uma linha em branco."></textarea>
+        <label for="nnHidden">Frase escondida (opcional)</label>
+        <input type="text" id="nnHidden" maxlength="240" placeholder="Aparece em letras miúdas no fim da notícia" />
+        <p class="news-gate-err" id="newsAddErr" role="status" aria-live="polite"></p>
+        <div class="news-gate-actions">
+          <button type="submit" class="primary">Publicar notícia</button>
+          <button type="button" class="news-gate-cancel" data-news-gate-close>Cancelar</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div id="pwRecOverlay" class="news-gate-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="pwRecTitle">
+    <div class="news-gate-box">
+      <h2 id="pwRecTitle">Recuperar senha</h2>
+      <p class="ng-sub">Informe o login/usuário da conta (morador, player ou agente), a chave mestra e a nova senha. A troca vale na hora e fica salva neste aparelho.</p>
+      <form id="pwRecForm">
+        <label for="recUser">Login / usuário</label>
+        <input type="text" id="recUser" autocomplete="username" placeholder="ex.: maria.silva ou agente.exemplo" />
+        <label for="recMaster">Chave mestra</label>
+        <input type="password" id="recMaster" autocomplete="off" placeholder="Chave mestra de recuperação" />
+        <label for="recNew">Nova senha</label>
+        <input type="password" id="recNew" autocomplete="new-password" placeholder="Nova senha" />
+        <label for="recConfirm">Confirmar nova senha</label>
+        <input type="password" id="recConfirm" autocomplete="new-password" placeholder="Repita a nova senha" />
+        <p class="news-gate-err" id="pwRecErr" role="status" aria-live="polite"></p>
+        <p class="pw-rec-ok hidden" id="pwRecOk" role="status" aria-live="polite">Senha alterada com sucesso. Entre com a nova senha.</p>
+        <div class="news-gate-actions">
+          <button type="submit" class="primary">TROCAR A SENHA</button>
+          <button type="button" class="news-gate-cancel" data-pw-rec-close>Cancelar</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <footer id="siteFooter">
+    <div>
+      <strong data-egg="footerbrand" style="cursor:pointer">REPÚBLICA DE ECHO VALLEY</strong>
+      <p>Portal Oficial do Governo · Prefeitura de Echo Valley — Av. Central, 100, Centro<button type="button" class="whisper-dot" data-nav="signal" aria-label="Arquivo">·</button></p>
+      <p class="foot-ghost" data-egg="footghost" style="cursor:pointer">edição nº 033 · revisada na madrugada · nenhum revisor consta</p>
+    </div>
+    <div class="footer-links">
+      <span data-egg="privacy" style="cursor:pointer">Privacidade</span>
+      <span>Termos</span>
+      <span data-egg="sitemap" style="cursor:pointer">Mapa do site</span>
+      <button type="button" class="version" id="secretTriggerBtn" aria-label="Versão do sistema GOV-4.17.09">GOV-4.17.09</button>
+    </div>
+  </footer>
+</div>
+
+<div id="radioPlayer" class="radio-player">
+  <div id="radioPanel" class="radio-panel hidden">
+    <h3>VOZ DA CIDADE</h3>
+    <p class="rp-sub">Estações geradas no próprio portal e rádios reais ao vivo do mundo inteiro, pelo diretório público Radio Browser. Toque em uma estação para sintonizar; o botão de play na barra abaixo liga e desliga o som de verdade.</p>
+    <figure class="illus illus-dark" data-illus="radio"></figure>
+    <div id="radioNarration" class="radio-narration hidden"></div>
+    <div class="city-radio-box">
+      <div class="city-radio-top"><span class="onair-badge" id="cityOnAir">NO AR</span><span class="city-radio-freq">101,7 FM · ECHO VALLEY</span></div>
+      <h4>Voz da Cidade</h4>
+      <p>O programa da cidade, no ar agora: um locutor com as notícias do dia de Echo Valley — diferentes conforme o horário em que você sintoniza — intercaladas com música no clima das rádios dos anos 80 e 90, e a estática certa entre uma coisa e outra.</p>
+      <button type="button" id="cityRadioBtn" class="city-radio-btn">▶ Ouvir a Voz da Cidade</button>
+      <p class="city-radio-status" id="cityRadioStatus" role="status" aria-live="polite">Manhã, tarde, noite e madrugada têm notícias e tons diferentes neste programa.</p>
+    </div>
+    <div class="radio-dial-box">
+      <p class="rp-sub" style="margin-bottom:8px"><strong style="color:#fff">SINTONIA MANUAL</strong> · gire o dial ou digite a frequência exata no campo abaixo. O que não está no diretório só aparece para quem sintoniza o ponto exato.</p>
+      <div class="dial-band" role="group" aria-label="Faixa do dial">
+        <button type="button" id="dialBandAM" class="active">AM · kHz</button>
+        <button type="button" id="dialBandFM">FM · MHz</button>
+      </div>
+      <input type="range" id="dialRange" min="200" max="1700" step="1" value="530" aria-label="Dial de frequência" />
+      <div class="dial-row">
+        <span class="dial-read" id="dialRead">530 kHz</span>
+        <button type="button" id="dialTuneBtn" class="dial-tune">Sintonizar</button>
+      </div>
+      <form class="dial-typed" id="dialTypedForm">
+        <label for="dialFreqInput">Frequência exata</label>
+        <input type="text" id="dialFreqInput" inputmode="decimal" autocomplete="off" placeholder="ex.: 101,7 · 88.0 · 777.777 · 666 · 999 · 113,4 · 356" aria-label="Digitar a frequência exata para sintonizar" />
+        <button type="submit" class="dial-tune">Sintonizar frequência</button>
+      </form>
+      <p class="dial-typed-hint">FM em MHz (87,5–118,0) e AM em kHz (200–1700). Vale para as estações da cidade, as frequências que não constam em lista nenhuma e os auxílios de radionavegação abaixo.</p>
+      <p class="dial-msg" id="dialMsg" role="status" aria-live="polite">O dial está em silêncio. Quase todo o espectro é só estática.</p>
+      <div class="station-list" id="radioSecretFound"></div>
+    </div>
+    <div class="navaid-box" id="navaidBox">
+      <p class="rp-sub" style="margin-bottom:8px"><strong style="color:#fff">RADIONAVEGAÇÃO AÉREA</strong> · auxílios rádio do Aeródromo Municipal de Echo Valley (SBEV), publicados no boletim de navegação da cidade. Sintonize a frequência de cada auxílio no dial manual — ou toque em “Sintonizar auxílio” — para ouvir o identificador em código Morse.</p>
+      <div class="navaid-paper">
+        <header class="navaid-head">
+          <div>
+            <p class="navaid-org">REPÚBLICA DE ECHO VALLEY · PREFEITURA MUNICIPAL</p>
+            <p class="navaid-sub">Secretaria de Transportes · Boletim de Radionavegação Aérea — SBEV</p>
+          </div>
+          <span class="navaid-stamp">SBEV<small>AERÓDROMO</small></span>
+        </header>
+        <div class="station-list" id="navaidList"></div>
+        <div class="navaid-map">
+          <h5>Esquema das rotas aéreas e dos auxílios — sem escala</h5>
+          <svg viewBox="0 0 560 300" role="img" aria-label="Esquema das rotas aéreas de Echo Valley: aeródromo ao centro-sul, VOR EVV a nordeste, NDB EV sobre o campo, NDB VL na Serra do Vento Escuro a noroeste, com as aerovias V-77, V-09 e o corredor do vale">
+            <rect x="1" y="1" width="558" height="298" fill="#f4efdc" stroke="#8a927c" stroke-width="2"/>
+            <path d="M40 268 L280 210 L470 84" fill="none" stroke="#1d5c39" stroke-width="2" stroke-dasharray="7 5"/>
+            <path d="M96 44 L280 210 L520 240" fill="none" stroke="#7a4b12" stroke-width="2" stroke-dasharray="7 5"/>
+            <path d="M280 210 L280 36" fill="none" stroke="#405a74" stroke-width="2" stroke-dasharray="3 5"/>
+            <rect x="238" y="196" width="86" height="26" fill="#d8d2b8" stroke="#5c6647" stroke-width="1.5"/>
+            <text x="281" y="213" text-anchor="middle" font-size="11" font-weight="700" fill="#22301f" font-family="Courier Prime, monospace">PISTA 09/27</text>
+            <circle cx="280" cy="238" r="6" fill="#1d5c39"/>
+            <text x="280" y="262" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22301f">NDB EV · 356 kHz</text>
+            <text x="280" y="277" text-anchor="middle" font-size="10" fill="#51614e">sobre o Aeródromo SBEV</text>
+            <circle cx="470" cy="84" r="7" fill="#7a4b12"/>
+            <circle cx="470" cy="84" r="13" fill="none" stroke="#7a4b12" stroke-width="1" stroke-dasharray="2 3"/>
+            <text x="470" y="66" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22301f">VOR/DME EVV · 113,40 MHz</text>
+            <text x="470" y="112" text-anchor="middle" font-size="10" fill="#51614e">Morro do Farol · NE do campo</text>
+            <circle cx="96" cy="44" r="6" fill="#405a74"/>
+            <text x="96" y="26" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22301f">NDB VL · 412 kHz</text>
+            <text x="96" y="66" text-anchor="middle" font-size="10" fill="#51614e">Serra do Vento Escuro · NO</text>
+            <text x="150" y="150" font-size="10.5" fill="#1d5c39" font-family="Courier Prime, monospace" transform="rotate(-24 150 150)">AEROVIA V-77</text>
+            <text x="392" y="150" font-size="10.5" fill="#7a4b12" font-family="Courier Prime, monospace" transform="rotate(8 392 150)">AEROVIA V-09</text>
+            <text x="292" y="120" font-size="10.5" fill="#405a74" font-family="Courier Prime, monospace">CORREDOR DO VALE</text>
+            <text x="452" y="286" font-size="10" fill="#51614e">Echo Valley · carta esquemática EV-NAV/26</text>
+          </svg>
+        </div>
+        <p class="navaid-note">Boletim EV-NAV/26: os auxílios EV e EVV operam 24 h. O NDB VL consta como “em manutenção” desde 1999 — mas o sinal dele continua no ar, e o boletim nunca foi corrigido. Pilotos que sobrevoam o vale depois das 03h33 devem confirmar o identificador duas vezes antes de confiar nele.</p>
+      </div>
+    </div>
+    <p class="rp-sub" style="margin-bottom:8px"><strong style="color:#fff">RÁDIOS REAIS AO VIVO</strong> · busca no Radio Browser por nome e/ou país (em inglês, ex.: Brazil, Germany, Japan)</p>
+    <form class="radio-search" id="radioSearchForm">
+      <input type="search" id="radioSearchName" placeholder="Nome da estação… ex.: jazz, BBC, rock" aria-label="Buscar estação pelo nome" />
+      <input type="search" id="radioSearchCountry" placeholder="País… ex.: Brazil" aria-label="Buscar estação pelo país" />
+      <button type="submit">Buscar estações</button>
+    </form>
+    <div id="radioRealStatus" class="radio-status" role="status" aria-live="polite">Abra o painel e toque em “Buscar estações” — ou deixe os campos vazios para ver as estações reais mais ouvidas do diretório.</div>
+    <div class="station-list" id="radioRealList"></div>
+  </div>
+  <div class="radio-bar">
+    <button type="button" id="radioPlayBtn" class="radio-play" aria-label="Tocar ou pausar a rádio">▶</button>
+    <div class="radio-info">
+      <strong id="radioStationName">Voz da Cidade</strong>
+      <span id="radioNowPlaying">Nenhuma estação sintonizada — abra “Estações” e escolha uma.</span>
+      <span id="radioStatusPill" class="radio-status-pill st-idle" role="status" aria-live="polite">SEM SINAL</span>
+    </div>
+    <label class="radio-vol"><span class="vol-txt">VOL</span> <input type="range" id="radioVolume" min="0" max="100" value="80" aria-label="Volume da rádio" /></label>
+    <button type="button" id="radioPanelBtn" class="radio-panel-btn" aria-expanded="false">Estações ▴</button>
+  </div>
+  <audio id="radioAudio" preload="none"></audio>
+</div>
+
+<div id="crimsonEye" class="crimson-eye" aria-hidden="true"><pre class="ce-pre"><span class="ce-art" id="crimsonEyeArt"></span></pre><svg id="ceSvg" viewBox="0 0 200 110" aria-hidden="true"><defs><radialGradient id="ceIrisGrad" cx="42%" cy="38%" r="75%"><stop offset="0%" stop-color="#ff7a5c"/><stop offset="45%" stop-color="#e02633"/><stop offset="100%" stop-color="#6d0812"/></radialGradient><clipPath id="ceClip"><path d="M8 55 Q100 -12 192 55 Q100 122 8 55 Z"/></clipPath></defs><ellipse cx="100" cy="102" rx="72" ry="7" fill="#000" opacity=".55"/><path d="M8 55 Q100 -12 192 55 Q100 122 8 55 Z" fill="#150409" stroke="#7d1220" stroke-width="2.5"/><g clip-path="url(#ceClip)"><rect x="0" y="0" width="200" height="110" fill="#1c0509"/><g id="ceIrisG"><circle cx="100" cy="55" r="31" fill="url(#ceIrisGrad)"/><path d="M78 34 q10 8 4 18 M122 32 q-8 10 -3 20 M84 78 q12 -6 22 0" stroke="#5c0a13" stroke-width="2" fill="none" opacity=".7"/><circle id="cePupil" cx="100" cy="55" r="13" fill="#0a0002"/><circle cx="90" cy="43" r="5" fill="#ffd9d9" opacity=".85"/><circle cx="112" cy="66" r="2.4" fill="#ffb3b3" opacity=".5"/></g><rect id="ceLidTop" x="0" y="0" width="200" height="56" fill="#05010a"/><rect id="ceLidBot" x="0" y="54" width="200" height="56" fill="#05010a"/></g></svg></div>
+
+<div id="watcherEyes" aria-hidden="true"><svg viewBox="0 0 66 30"><g class="eyeG"><g fill="none" stroke="#101410" stroke-width="1.7"><path d="M4 15 Q17 4 30 15 Q17 24 4 15 Z"/><path d="M36 15 Q49 4 62 15 Q49 24 36 15 Z"/></g><circle cx="17" cy="14.4" r="3.5" fill="#101410"/><circle cx="49" cy="14.4" r="3.5" fill="#101410"/></g></svg></div>
+
+<div id="eggToast" class="egg-toast hidden" role="status" aria-live="polite"></div>
+<div id="virusOverlay" class="virus-overlay hidden" aria-hidden="true"><canvas id="virusCanvas" aria-hidden="true"></canvas><div class="virus-msg hidden" id="virusMsg"><strong>PERDA TOTAL DO PC</strong><span>SISTEMA COMPROMETIDO — PERDA TOTAL</span><small>todos os arquivos foram consumidos · nenhum processo responde · a gosma chegou ao kernel</small></div><button type="button" id="virusRestart" class="virus-restart hidden">reiniciar</button></div>
+<div id="intruderOverlay" class="intruder-overlay hidden" role="alertdialog" aria-label="Intruso detectado">
+  <div class="intruder-alert" id="intruderAlert">INTRUSO DETECTADO // PROTOCOLO DE SEGURANÇA ATIVADO</div>
+  <div class="intruder-status" id="intruderStatus">APAGANDO SESSÃO · PURGANDO ACESSO · ENCERRANDO SISTEMA</div>
+  <button type="button" id="restartBtn" class="restart-btn hidden">REINICIAR SISTEMA</button>
+  <div id="restartSub" class="restart-sub hidden">SISTEMA PURGADO · NENHUMA SESSÃO ATIVA</div>
+</div>
+
+
+<script src="js/01.js"></script>
+
+
+<script src="js/02.js"></script>
+<script src="js/03.js"></script>
+<script src="js/04.js"></script>
+<script src="js/05.js"></script>
+
+<script src="js/06.js"></script>
+
+<script src="js/07.js"></script>
+<script src="js/08.js"></script>
+
+<link rel="stylesheet" href="css/02.css" />
+<script src="js/09.js"></script>
+<script src="js/10.js"></script>
+<script src="js/11.js"></script>
+<script src="js/12.js"></script>
+
+<link rel="stylesheet" href="css/03.css" />
+<script src="js/13.js"></script>
+<link rel="stylesheet" href="css/04.css" />
+<script src="js/14.js"></script>
+<link rel="stylesheet" href="css/05.css" />
+<script src="js/15.js"></script>
+<link rel="stylesheet" href="css/06.css" />
+<script src="js/16.js"></script>
+<link rel="stylesheet" href="css/07.css" />
+<script src="js/17.js"></script>
+<link rel="stylesheet" href="css/08.css" />
+<script src="js/18.js"></script>
+<link rel="stylesheet" href="css/09.css" />
+<script src="js/19.js"></script>
+<link rel="stylesheet" href="css/10.css" />
+<script src="js/20.js"></script>
+<link rel="stylesheet" href="css/11.css" />
+<script src="js/21.js"></script>
+
+<link rel="stylesheet" href="css/12.css" id="v33css" />
+<script src="js/22.js"></script>
+<script src="js/23.js"></script>
+<script src="js/24.js"></script>
+<script src="js/25.js"></script>
+<script src="js/26.js"></script>
+<script src="js/27.js"></script>
+<link rel="stylesheet" href="css/13.css" />
+<script src="js/28.js"></script>
+<link rel="stylesheet" href="css/14.css" />
+<script src="js/29.js"></script>
+<link rel="stylesheet" href="css/15.css" />
+<script src="js/30.js"></script>
+<link rel="stylesheet" href="css/16.css" />
+<script src="js/31.js"></script>
+<link rel="stylesheet" href="css/17.css" />
+<script src="js/32.js"></script>
+</body>
+</html>
