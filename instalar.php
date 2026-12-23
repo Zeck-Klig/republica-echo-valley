@@ -30,7 +30,7 @@ if (!file_exists($configFile)) {
         '<div class="err"><p>Não encontrei o arquivo <code>config.php</code> ' .
         'nesta pasta.</p><p>Copie o <code>config.exemplo.php</code> com o nome ' .
         '<code>config.php</code>, preencha com os dados do banco MySQL do painel ' .
-        'da InfinityFree e recarregue esta página.</p></div>');
+        'da hospedagem PHP com MySQL e recarregue esta página.</p></div>');
 }
 
 $config = require $configFile;
@@ -60,7 +60,7 @@ try {
 } catch (Exception $e) {
     ev_page('Não conectou no banco',
         '<h1>Não consegui conectar no banco</h1><div class="err">' .
-        '<p>Confira no painel da InfinityFree (MySQL Databases) se o host, ' .
+        '<p>Confira no painel da hospedagem PHP com MySQL (MySQL Databases) se o host, ' .
         'o nome do banco, o usuário e a senha do <code>config.php</code> ' .
         'estão copiados exatamente como aparecem lá, sem espaços sobrando.</p>' .
         '<p>Detalhe técnico: ' . htmlspecialchars($e->getMessage()) . '</p></div>');
