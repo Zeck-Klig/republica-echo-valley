@@ -1,7 +1,7 @@
-# Portal Echo Valley na InfinityFree, com banco compartilhado
+# Portal Echo Valley na hospedagem PHP com MySQL, com banco compartilhado
 
 Este pacote faz o portal funcionar **para você e para os players ao mesmo
-tempo**, de graça, na sua hospedagem InfinityFree
+tempo**, de graça, na sua hospedagem hospedagem PHP com MySQL
 (`republicaechovalley.site.je`).
 
 Antes, cada navegador guardava os dados sozinho: o player se cadastrava no
@@ -10,20 +10,20 @@ notícias, inventário, pets, casa, relatórios e blogs ficam guardados num
 banco MySQL no servidor, e todo mundo vê os mesmos dados.
 
 O site foi dividido em vários arquivos pequenos (HTML, CSS e JS separados),
-porque a InfinityFree apaga arquivos HTML/PHP/JS maiores que 1 MB. Nenhum
+porque a hospedagem PHP com MySQL apaga arquivos HTML/PHP/JS maiores que 1 MB. Nenhum
 arquivo deste pacote passa de 150 KB.
 
 ---
 
-## Passo 1 — Criar o banco MySQL na InfinityFree
+## Passo 1 — Criar o banco MySQL na hospedagem PHP com MySQL
 
-1. Entre na sua conta da InfinityFree e abra a conta do site
+1. Entre na sua conta da hospedagem PHP com MySQL e abra a conta do site
    `republicaechovalley.site.je`.
 2. Clique em **Control Panel** (isso também libera o FTP/File Manager).
 3. Procure **MySQL Databases** e crie um banco novo, por exemplo com o nome
    `echovalley`. O nome final fica algo como `if0_12345678_echovalley`.
 4. Anote os dados que o painel mostra:
-   - **MySQL Host Name** (ex.: `sql123.infinityfree.com`)
+   - **MySQL Host Name** (ex.: `sql123.hospedagem-php-mysql.com`)
    - **Database Name** (ex.: `if0_12345678_echovalley`)
    - **MySQL User Name** (ex.: `if0_12345678`)
    - **MySQL Password** (a senha do banco; em algumas contas é a mesma senha
@@ -48,7 +48,7 @@ arquivo deste pacote passa de 150 KB.
 
 ## Passo 3 — Enviar os arquivos para htdocs
 
-1. No painel da InfinityFree, abra o **File Manager** e entre na pasta
+1. No painel da hospedagem PHP com MySQL, abra o **File Manager** e entre na pasta
    **`htdocs`**.
 2. Apague os arquivos padrão que estiverem lá dentro (ex.: `index2.html`),
    se existirem. **Não apague** um `config.php` que você já tenha enviado
@@ -61,7 +61,7 @@ arquivo deste pacote passa de 150 KB.
    - as pastas `css/` e `js/` inteiras
 
    Dica: se o File Manager deixar enviar um ZIP e extrair lá dentro, envie o
-   `echo-valley-infinityfree-mysql.zip` para `htdocs` e extraia. Depois
+   `echo-valley-hospedagem-php-mysql-mysql.zip` para `htdocs` e extraia. Depois
    confira se o `index.html` ficou direto em `htdocs`, e não dentro de uma
    subpasta.
 
@@ -120,7 +120,7 @@ Você pode reenviar o site inteiro quando quiser:
   Fotos muito grandes podem deixar o salvamento lento; prefira imagens
   pequenas. A galeria de avatares pré-definidos pode não carregar nesta
   cópia (os avatares desenhados e as fotos enviadas funcionam).
-- **Conta gratuita:** a InfinityFree pode suspender contas com quase
+- **Conta gratuita:** a hospedagem PHP com MySQL pode suspender contas com quase
   nenhuma visita por muito tempo, e tem limite diário de acessos bem alto
   para um grupo pequeno. Abrir o site de vez em quando mantém a conta viva.
 - **Backup:** de tempos em tempos, no painel (phpMyAdmin), exporte a tabela
