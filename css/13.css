@@ -1,0 +1,39 @@
+.v34-pat{background:#f7f2df;border:1px solid #c9bd93;border-radius:12px;padding:14px 16px;color:#26331f;margin-bottom:12px}
+.v34-pat h5{margin:0 0 6px;font-size:1.02rem}
+.v34-sym{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.v34-sym span{background:#efe6c8;border:1px solid #c9bd93;border-radius:999px;padding:3px 10px;font-size:.8rem;font-family:var(--mono)}
+.v34-opts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.v34-why{background:#e9f2e4;border:1px solid #9db98d;border-radius:10px;padding:10px 12px;margin-top:10px;font-size:.92rem}
+.v34-why.err{background:#f9e3e3;border-color:#cf9a9a}
+.v34-code{font-family:var(--mono);font-size:1.05rem;background:#0d1526;color:#d7e3ff;border-radius:10px;padding:14px 16px;letter-spacing:.02em;white-space:pre-wrap;word-break:break-all}
+.v34-code .ok{color:#7ee787}
+.v34-code .bad{background:#7c1626;color:#fff;border-radius:3px}
+.v34-code .cur{border-bottom:2px solid #f2d06b}
+.v34-typein{width:100%;font-family:var(--mono);font-size:1rem;padding:10px 12px;border-radius:10px;border:2px solid #41598c;background:#fffdf4;color:#26331f;margin-top:10px}
+.v34-wirewrap{position:relative;display:flex;justify-content:space-between;gap:40px;background:#101623;border-radius:12px;padding:18px 16px;margin-top:10px}
+.v34-wirecol{display:flex;flex-direction:column;gap:12px;z-index:2}
+.v34-plug,.v34-sock{display:flex;align-items:center;gap:8px;font-family:var(--mono);font-size:.8rem;color:#d7e3ff;background:#1a2438;border:2px solid #33456b;border-radius:10px;padding:8px 10px;cursor:pointer}
+.v34-plug .dot,.v34-sock .dot{width:18px;height:18px;border-radius:50%;flex:none;box-shadow:0 0 8px rgba(0,0,0,.5) inset}
+.v34-plug.sel{border-color:#f2d06b;background:#2a2410}
+.v34-plug.done,.v34-sock.done{opacity:.45;pointer-events:none}
+.v34-wiresvg{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+.v34-fall{position:relative;height:300px;background:linear-gradient(#0d1526 70%,#1d2b1a);border-radius:12px;overflow:hidden;margin-top:10px;touch-action:none}
+.v34-drop{position:absolute;transform:translateX(-50%);background:#f4efdc;color:#26331f;border:1px solid #8a7a4a;border-radius:8px;padding:3px 9px;font-family:var(--mono);font-size:.78rem;white-space:nowrap}
+.v34-drop.bad{background:#f9e3e3;border-color:#a33}
+.v34-bin{position:absolute;bottom:6px;width:92px;height:52px;transform:translateX(-50%);background:linear-gradient(#3f6212,#2c4a0c);clip-path:polygon(6% 0,94% 0,84% 100%,16% 100%);display:flex;align-items:flex-start;justify-content:center;color:#e9f5d8;font-family:var(--mono);font-size:.62rem;padding-top:5px}
+.v34-farm{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px}
+.v34-plot{border:2px solid #6d5320;border-radius:12px;min-height:92px;padding:10px 8px;text-align:center;cursor:pointer;font-family:var(--mono);font-size:.8rem;color:#26331f;background:#cbb27a}
+.v34-plot small{display:block;margin-top:4px;font-size:.68rem;opacity:.8}
+.v34-plot.s1{background:#a97e4f}.v34-plot.s2{background:#8fae5a}.v34-plot.s3{background:#6f9e4a}.v34-plot.s4{background:#d9a441;border-color:#b97f16}.v34-plot.s5{background:#7a6a55;color:#e8e0cc}
+.v34-petcard{background:#f7f2df;border:1px solid #c9bd93;border-radius:14px;padding:14px;color:#26331f}
+.v34-pethead{display:flex;gap:14px;align-items:center}
+.v34-pethead svg{flex:none;background:#e9f2e4;border-radius:12px;border:1px solid #c9bd93}
+.v34-stat{display:flex;align-items:center;gap:8px;font-family:var(--mono);font-size:.78rem;margin-top:6px}
+.v34-stat .bar{flex:1;height:10px;background:#ddd3ae;border-radius:99px;overflow:hidden}
+.v34-stat .bar i{display:block;height:100%;background:#57a773}
+.v34-stat .bar i.low{background:#c0392b}
+.v34-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.v34-alert{position:fixed;left:12px;bottom:calc(max(env(safe-area-inset-bottom,0px),0px) + 84px);z-index:60;background:#fff7dd;border:2px solid #b97f16;color:#4a3205;border-radius:12px;padding:10px 12px;max-width:min(330px,86vw);box-shadow:0 10px 30px rgba(0,0,0,.35);font-size:.88rem}
+.v34-alert button{margin-top:6px}
+.v34-house-lvl{font-family:var(--mono);background:#12291e;color:#f2d06b;border-radius:10px;padding:10px 14px;display:inline-block}
+@media (max-width:640px){ .v34-farm{grid-template-columns:repeat(3,1fr)} .v34-code{font-size:.92rem} }
