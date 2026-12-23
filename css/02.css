@@ -1,0 +1,89 @@
+/* ================= EXPANSÃO v23 — persistência, serviços vivos, notas e plantas das casas ================= */
+.ev-panel{margin-top:30px;background:#fffdf4;border:1px solid #cfc9a8;border-radius:6px;padding:22px 22px 18px;box-shadow:0 8px 22px rgba(30,40,25,.08)}
+.ev-panel h2{margin:0 0 6px;font-size:21px;color:#22301f}
+.ev-panel h3{margin:0 0 6px;font-size:17px;color:#22301f}
+.ev-panel p.ev-sub{margin:0 0 16px;color:#51614e;line-height:1.65;font-size:14.5px}
+.ev-form{display:grid;grid-template-columns:1fr 1fr;gap:14px 16px}
+.ev-field{display:flex;flex-direction:column;gap:6px}
+.ev-field.full{grid-column:1/-1}
+.ev-field label{font-size:12px;font-weight:700;letter-spacing:.05em;color:#46543f;text-transform:uppercase}
+.ev-field input,.ev-field select,.ev-field textarea{padding:12px;border:1px solid #b9bfa4;border-radius:4px;background:#fff;font:inherit;font-size:15px;color:#23281e;min-height:48px;width:100%}
+.ev-field textarea{min-height:96px;resize:vertical}
+.ev-field .ev-err{color:#9e1b32;font-size:13px;font-weight:700}
+.ev-actions{grid-column:1/-1;display:flex;gap:10px;flex-wrap:wrap;margin-top:2px}
+.ev-btn{background:#1d3a2a;color:#fff;border:0;padding:13px 20px;font-weight:800;border-radius:4px;min-height:50px;cursor:pointer;letter-spacing:.02em}
+.ev-btn:hover{background:#26503a}
+.ev-btn.ghost{background:transparent;color:#1d3a2a;border:1.5px solid #1d3a2a}
+.ev-btn.ghost:hover{background:rgba(29,58,42,.08)}
+.ev-btn.small{padding:9px 14px;min-height:42px;font-size:13.5px}
+.ev-msg{grid-column:1/-1;font-size:14px;line-height:1.6;margin:0}
+.ev-msg.err{color:#9e1b32;font-weight:700}
+.ev-msg.ok{color:#1d5c39;font-weight:700}
+.ev-lookup{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+.ev-lookup input{flex:1;min-width:200px;padding:12px;border:1px solid #b9bfa4;border-radius:4px;font:inherit;min-height:50px;background:#fff}
+.ev-status-card{margin-top:16px;border:1px dashed #9a7d2e;background:#fbf7e6;border-radius:5px;padding:16px 18px}
+.ev-status-card h4{margin:0 0 6px;font-size:16px;color:#22301f}
+.ev-status-card p{margin:4px 0;color:#46543f;line-height:1.6;font-size:14.5px}
+.ev-receipt{margin-top:18px}
+.ev-receipt .doc-meta td,.ev-receipt .doc-meta th{font-size:13.5px}
+.ev-boleto{margin-top:14px;border:1px solid #d8d2bd;background:#fff;padding:16px 18px;border-radius:4px;font-family:var(--mono);font-size:13.5px;line-height:1.8;color:#23281e;word-break:break-all}
+.ev-boleto .ev-boleto-head{font-family:var(--sans);font-weight:800;font-size:15px;word-break:normal}
+.ev-paid{display:inline-block;margin-top:8px;border:2px solid #1d5c39;color:#1d5c39;font-weight:800;padding:4px 10px;border-radius:4px;transform:rotate(-3deg);font-family:var(--mono);font-size:12.5px;letter-spacing:.08em}
+.ev-phones{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px;margin-top:6px}
+.ev-phone{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;background:#fff;border:1px solid #cfc9a8;border-radius:5px;padding:13px 15px;cursor:pointer;font:inherit}
+.ev-phone:hover{border-color:#1d3a2a;background:#f4f8ee}
+.ev-phone strong{color:#22301f;font-size:15px}
+.ev-phone span{font-family:var(--mono);color:#51614e;font-size:13.5px}
+.ev-callbox{margin-top:16px;background:#0a1a12;color:#e8f4e4;border-radius:6px;padding:20px;text-align:center;border-top:3px solid var(--brass,#c9ab54)}
+.ev-callbox .ev-callnum{font-family:var(--mono);font-size:20px;letter-spacing:.04em;margin:4px 0}
+.ev-callbox .ev-calltime{font-family:var(--mono);font-size:30px;color:#a8e6b0;margin:6px 0 14px}
+.ev-callbox p{color:#a9c4ab;margin:0 0 6px;font-size:14px}
+.ev-endcall{background:#a3121e;color:#fff;border:0;border-radius:50px;padding:13px 30px;font-weight:800;min-height:50px;cursor:pointer}
+.ev-endcall:hover{background:#c21825}
+.ev-table{width:100%;border-collapse:collapse;margin-top:12px;font-size:14.5px}
+.ev-table th,.ev-table td{border:1px solid #d8d2bd;padding:9px 11px;text-align:left}
+.ev-table th{background:#f1ecd7;color:#22301f}
+.ev-events{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.ev-event{background:#fffdf4;border:1px solid #cfc9a8;border-radius:6px;padding:18px;display:flex;flex-direction:column;gap:6px}
+.ev-event .ev-evdate{font-family:var(--mono);font-size:12px;letter-spacing:.08em;color:#7a5f14;font-weight:700}
+.ev-event h3{margin:0;font-size:17.5px;color:#22301f}
+.ev-event p{margin:0;color:#51614e;font-size:14px;line-height:1.6}
+.ev-event .ev-form{grid-template-columns:1fr;margin-top:8px}
+.ev-comments{margin-top:34px;border-top:2px solid #e3ddc2;padding-top:22px}
+.ev-comments h3{margin:0 0 12px;font-size:19px;color:#22301f}
+.ev-comment{background:#fffdf4;border:1px solid #e0dac0;border-radius:5px;padding:13px 16px;margin-bottom:10px}
+.ev-comment strong{color:#22301f}
+.ev-comment small{color:#7a7460;font-family:var(--mono);font-size:11.5px;margin-left:8px}
+.ev-comment p{margin:5px 0 0;color:#3d4a38;line-height:1.65;font-size:14.5px}
+.ev-share{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.ev-share button{background:transparent;border:1.5px solid #1d3a2a;color:#1d3a2a;padding:10px 16px;border-radius:4px;font-weight:700;cursor:pointer;min-height:46px;font:inherit;font-size:14px}
+.ev-share button:hover{background:rgba(29,58,42,.08)}
+.ev-share .ev-share-msg{font-size:13.5px;color:#1d5c39;font-weight:700;align-self:center}
+/* Bloco de notas pessoal do agente */
+.ev-notes{margin-top:26px;border-top:1px solid #2a4a35;padding-top:22px}
+.ev-notes h3{margin:0 0 4px;color:#fff;font-family:var(--serif);font-weight:600;font-size:21px}
+.ev-notes .ev-notes-sub{color:#8aa88e;font-size:13.5px;margin:0 0 14px;line-height:1.6}
+.ev-notes-tools{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.ev-notes-tools input[type=search]{flex:1;min-width:180px;padding:11px 12px;border:1px solid #2a4a35;background:#040a06;color:#e8f4e4;border-radius:3px;min-height:48px;font:inherit}
+.ev-note-card{background:#f8f5ec;color:#23281e;border-radius:3px;padding:16px 18px;margin-bottom:12px;box-shadow:0 8px 20px rgba(0,0,0,.35);background-image:repeating-linear-gradient(#f8f5ec,#f8f5ec 27px,#e7e1c9 28px)}
+.ev-note-card h4{margin:0 0 2px;font-size:16.5px;font-family:var(--serif)}
+.ev-note-card small{font-family:var(--mono);font-size:11.5px;color:#7a7460}
+.ev-note-card p{margin:8px 0 0;line-height:1.65;font-size:14.5px;white-space:pre-wrap}
+.ev-note-card .ev-note-actions{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.ev-note-card .ev-note-actions button,.ev-notes .ev-note-new{background:#e8f4e4;color:#0a1a12;border:1px solid #33513c;padding:9px 14px;border-radius:3px;font-weight:700;cursor:pointer;min-height:42px;font:inherit;font-size:13.5px}
+.ev-note-card .ev-note-actions button:hover,.ev-notes .ev-note-new:hover{background:#fff}
+.ev-note-card .ev-note-actions button.danger{border-color:#7c2e2e;color:#7c1d1d}
+.ev-note-editor{background:#f8f5ec;color:#23281e;border-radius:3px;padding:18px;margin-bottom:14px;box-shadow:0 8px 20px rgba(0,0,0,.35)}
+.ev-note-editor label{display:block;font-size:11.5px;font-weight:700;letter-spacing:.06em;color:#5c6656;margin:10px 0 5px;text-transform:uppercase}
+.ev-note-editor input,.ev-note-editor textarea{width:100%;padding:11px 12px;border:1px solid #c9c2a4;border-radius:3px;background:#fffef9;font:inherit;color:#23281e}
+.ev-note-editor textarea{min-height:130px;resize:vertical;line-height:1.6}
+.ev-note-editor .ev-actions{margin-top:14px}
+.ev-notes-empty{color:#8aa88e;font-family:var(--mono);font-size:13px;line-height:1.7}
+/* Plantas das casas — padrão arquitetônico */
+.hp-room-g{cursor:pointer}
+.hp-room-g:hover .hp-room-body,.hp-room-g:focus .hp-room-body{fill:rgba(154,125,46,.20)}
+.hp-room-g.sel .hp-room-body{fill:rgba(154,125,46,.26)}
+.house-interior{margin:12px 0 4px;border:1px solid #c9c2a4;border-radius:4px;overflow:hidden;background:#f4efdd}
+.house-interior svg{display:block;width:100%;height:auto}
+.house-interior figcaption{font-family:var(--mono);font-size:11.5px;color:#5c6656;padding:8px 12px;background:#fbf7e6;border-top:1px solid #e0dac0}
+@media (max-width:700px){.ev-form{grid-template-columns:1fr}.ev-phones{grid-template-columns:1fr}}
