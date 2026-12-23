@@ -4,9 +4,9 @@
    ------------------------------------------------------------
    1. Copie este arquivo com o nome config.php
       (na mesma pasta do api.php, dentro de htdocs).
-   2. Preencha com os dados do banco MySQL que a InfinityFree
+   2. Preencha com os dados do banco MySQL que a hospedagem PHP com MySQL
       mostra no painel (MySQL Databases):
-        host    -> geralmente algo como sql123.infinityfree.com
+        host    -> geralmente algo como sql123.hospedagem-php-mysql.com
         banco   -> nome do banco, ex.: if0_12345678_echovalley
         usuario -> ex.: if0_12345678
         senha   -> a senha do banco (ou da conta de hospedagem)
@@ -16,7 +16,7 @@
    ============================================================ */
 
 return array(
-    'host'    => 'sqlXXX.infinityfree.com',
+    'host'    => 'sqlXXX.hospedagem-php-mysql.com',
     'banco'   => 'if0_XXXXXXXX_echovalley',
     'usuario' => 'if0_XXXXXXXX',
     'senha'   => 'COLOQUE-A-SENHA-DO-BANCO-AQUI',
