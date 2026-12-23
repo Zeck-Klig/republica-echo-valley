@@ -1,10 +1,12 @@
 # Marca do autor
 
-Echo Valley, Whogere e Blarck sao criacoes de Zeck Kliglinton Duarte.
+Whogere e Blarck sao criacoes de Zeck Kliglinton Duarte.
 
-Ao reutilizar qualquer exemplo deste repositorio, mantenha o cabecalho de marca no codigo:
+O termo Echo Valley tem direitos autorais de terceiros e nao e reivindicado como criacao do autor deste repositorio.
+
+Ao reutilizar exemplos deste repositorio, mantenha o cabecalho:
 
 ```
-/* Blarck - Echo Valley / Whogere
+/* Blarck - Whogere
    Autor: Zeck Kliglinton Duarte */
 ```
