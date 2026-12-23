@@ -1,0 +1,165 @@
+/* ================= EXPANSÃO v26 — ETAPAS, ASSINATURAS, PROJETOR, BANCO, INVENTÁRIO, FORMULÁRIOS ================= */
+/* --- 1) Cinco etapas e blocos longos do Ressuscitador --- */
+.know-list{margin:6px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+.know-list li{background:#07130c;border:1px solid #2a4a35;border-radius:4px;padding:10px 14px;color:#dcead9;line-height:1.55}
+.steps-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(158px,1fr));gap:12px;margin:16px 0 6px}
+.step-card{position:relative;background:#07130c;border:1px solid #2a4a35;border-radius:6px;padding:16px 14px 12px}
+.step-card .step-num{position:absolute;top:-13px;left:12px;background:#c9ab54;color:#0a1a12;font-family:var(--mono);font-weight:700;font-size:14px;width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.step-card h4{margin:6px 0 6px;color:#fff;font-family:var(--mono);font-size:14.5px;letter-spacing:.04em}
+.step-card p{margin:0!important;color:#b9cfb4!important;font-size:13.5px;line-height:1.6!important}
+.step-card--fail{border-color:#a03d2d;background:#170b06}
+.step-card--fail .step-num{background:#c0452f;color:#fff}
+.step-card--fail h4{color:#ffb59f}
+.step-note{margin:14px 0 0!important;color:#dcead9!important;font-size:15px}
+.step-alert{margin-top:14px;border-radius:6px;padding:16px 18px;background:#170b06;border:1px solid #a03d2d}
+.step-alert h4{margin:0 0 8px;color:#ffb59f;font-family:var(--mono);font-size:13px;letter-spacing:.1em;text-transform:uppercase}
+.step-alert p{margin:0!important;color:#f0d9cf!important;line-height:1.7!important}
+.step-alert--honest{background:#0a1420;border-color:#3d6391}
+.step-alert--honest h4{color:#a8cdf0}
+.step-alert--honest p{color:#d7e7f5!important}
+.tipo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:14px}
+.tipo-card{background:#07130c;border:1px solid #2a4a35;border-radius:6px;padding:14px 16px}
+.tipo-card h4{margin:0 0 6px;color:#e8d48a;font-family:var(--mono);font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+.tipo-card p{margin:0!important;color:#b9cfb4!important;font-size:13.5px;line-height:1.65!important}
+.proto-list{margin:8px 0 0;padding-left:22px;display:grid;gap:7px}
+.proto-list li{color:#dcead9;line-height:1.6}
+/* --- 2) Assinaturas manuscritas --- */
+.sig-hand{display:inline-block;line-height:1.15;padding:0 6px 2px;white-space:nowrap;max-width:100%}
+.doc-sign .sig-hand{margin-bottom:-8px;position:relative;z-index:1}
+/* --- Caixa de entrada de assinaturas --- */
+.sign-inbox{margin-top:26px;border:1px solid #2a4a35;border-radius:8px;background:#050d08;padding:20px}
+.sign-inbox>h3{margin:0 0 4px;color:#fff;font-family:var(--mono);letter-spacing:.05em;font-size:17px}
+.sign-inbox>.sub{color:#8fae94;margin:0 0 14px;line-height:1.6;font-size:14px}
+.sign-item{border:1px solid #24402e;border-radius:6px;background:#07130c;padding:14px 16px;margin-top:12px}
+.sign-item h4{margin:0;color:#e8f4e4;font-size:15.5px}
+.sign-item .meta{color:#8fae94;font-family:var(--mono);font-size:12px;margin:5px 0 0;line-height:1.6}
+.sign-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.sign-actions button{border:1px solid #3c5c46;background:#0a1a12;color:#e8f4e4;padding:9px 14px;border-radius:4px;font-weight:700;min-height:42px;cursor:pointer}
+.sign-actions button:hover{border-color:#c9ab54;color:#e8d48a}
+.sign-actions button.act-sign{background:#c9ab54;border-color:#c9ab54;color:#0a1a12}
+.sign-actions button.act-deny{border-color:#a03d2d;color:#ffb59f}
+.sign-status{display:inline-block;margin-top:10px;font-family:var(--mono);font-size:12px;letter-spacing:.06em;padding:5px 10px;border-radius:3px;border:1.6px solid #8fae94;color:#b9cfb4;transform:rotate(-1.2deg);text-transform:uppercase}
+.sign-status.st-assinado{border-color:#7fb069;color:#a9d69b}
+.sign-status.st-confirmado{border-color:#6d9dc5;color:#a8cdf0}
+.sign-status.st-negado{border-color:#c0452f;color:#ff9d87}
+.sign-status.st-pendente{border-style:dashed}
+.sign-detail{margin-top:14px}
+.sign-deny-row{display:none;gap:8px;flex-wrap:wrap;margin-top:12px}
+.sign-deny-row.open{display:flex}
+.sign-deny-row input{flex:1 1 240px;background:#040a06;border:1px solid #3c5c46;color:#e8f4e4;border-radius:4px;padding:10px 12px;min-height:42px}
+.sign-deny-row button{border:1px solid #a03d2d;background:#2a0d06;color:#ffb59f;padding:9px 14px;border-radius:4px;font-weight:700;min-height:42px;cursor:pointer}
+.sign-empty{color:#8fae94;font-family:var(--mono);font-size:13px;margin:6px 0 0}
+/* --- Overlay da animação de assinatura --- */
+.sign-overlay{position:fixed;inset:0;background:rgba(2,6,3,.86);z-index:300;display:flex;align-items:flex-start;justify-content:center;padding:20px 14px 132px;overflow-y:auto}
+.sign-overlay.hidden{display:none}
+.sign-sheet{width:min(620px,100%);max-height:92vh;overflow:auto}
+.sign-zone{margin-top:26px;border-top:1px dashed #b9bfa4;padding-top:18px;text-align:left}
+.sign-zone .who{font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:#5c6656;text-transform:uppercase}
+.sig-write-wrap{position:relative;height:96px;margin-top:6px}
+.sig-writing{display:inline-block;font-size:44px;line-height:1.2;white-space:nowrap;overflow:hidden;width:0;vertical-align:top}
+.sig-writing.go{animation:sigwrite 1.7s steps(26,end) .25s forwards}
+@keyframes sigwrite{from{width:0}to{width:100%}}
+.sig-pen{position:absolute;top:2px;left:0;width:15px;height:15px;background:#14231a;clip-path:polygon(0 100%,18% 55%,82% 0,100% 18%,45% 82%);opacity:0}
+.sig-pen.go{opacity:1;animation:sigpen 1.7s steps(26,end) .25s forwards}
+@keyframes sigpen{0%{left:0;top:26px}30%{top:6px}55%{top:30px}80%{top:10px}100%{left:calc(100% - 18px);top:22px;opacity:0}}
+.sig-flourish{display:block;width:100%;height:34px;margin-top:-16px}
+.sig-flourish path{fill:none;stroke-width:2.2;stroke-linecap:round;stroke-dasharray:520;stroke-dashoffset:520}
+.sig-flourish.go path{animation:sigdraw 1.3s ease .9s forwards}
+@keyframes sigdraw{to{stroke-dashoffset:0}}
+.sign-stamp-big{display:inline-block;margin-top:16px;border:3px double #2f6131;color:#2f6131;font-family:var(--mono);font-weight:700;letter-spacing:.14em;padding:8px 16px;border-radius:4px;transform:rotate(-3deg) scale(2.2);opacity:0;text-transform:uppercase;font-size:15px}
+.sign-stamp-big.go{animation:sigstamp .38s ease forwards}
+@keyframes sigstamp{to{transform:rotate(-3deg) scale(1);opacity:1}}
+.sign-overlay .done-row{margin-top:18px;display:flex;justify-content:flex-end}
+/* --- 3) Projetor de slides --- */
+.proj{margin-top:18px;background:#020503;border:1px solid #24402e;border-radius:8px;padding:22px 18px 16px;position:relative;overflow:hidden}
+.proj-machine{position:relative;height:34px;margin:0 auto 4px;width:170px}
+.proj-reel{position:absolute;top:0;left:14px;width:30px;height:30px;border:2px solid #3c5c46;border-radius:50%;background:radial-gradient(circle,#16281c 32%,transparent 33%),conic-gradient(from 0deg,#24402e 0 40deg,transparent 40deg 90deg,#24402e 90deg 130deg,transparent 130deg 180deg,#24402e 180deg 220deg,transparent 220deg 270deg,#24402e 270deg 310deg,transparent 310deg);animation:projreel 7s linear infinite}
+.proj-reel--b{left:auto;right:14px;animation-duration:9s}
+@keyframes projreel{to{transform:rotate(360deg)}}
+.proj-lamp{position:absolute;left:50%;top:12px;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:#ffe9a8;box-shadow:0 0 22px 8px rgba(255,214,120,.55)}
+.proj-beam{height:52px;margin:0 auto;width:min(560px,86%);background:linear-gradient(to bottom,rgba(255,232,160,.20),rgba(255,232,160,.03));clip-path:polygon(46% 0,54% 0,100% 100%,0 100%)}
+.proj-screen{display:block;width:100%;min-height:300px;position:relative;border:10px solid #101010;outline:2px solid #3a3a3a;border-radius:3px;background:radial-gradient(ellipse at 50% 42%,#fdf6d8 0%,#efe3b0 55%,#d9c88a 100%);cursor:pointer;overflow:hidden;padding:52px 26px 40px;text-align:center;box-shadow:0 0 60px rgba(255,232,160,.14) inset,0 18px 40px rgba(0,0,0,.6);animation:projflicker 4.2s infinite}
+@keyframes projflicker{0%,100%{filter:brightness(1)}8%{filter:brightness(1.05)}9%{filter:brightness(.96)}22%{filter:brightness(1.02)}54%{filter:brightness(.985)}55%{filter:brightness(1.04)}78%{filter:brightness(1)}}
+.proj-slide-num{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.3em;color:#6d5c1e}
+.proj-slide-text{display:block;margin-top:30px;font-family:var(--mono);font-weight:700;font-size:clamp(21px,4.6vw,36px);letter-spacing:.08em;line-height:1.5;color:#191408;animation:projjitter 3.4s infinite}
+@keyframes projjitter{0%,100%{transform:translate(0,0)}25%{transform:translate(.5px,-.4px)}50%{transform:translate(-.4px,.5px)}75%{transform:translate(.3px,.3px)}}
+.proj-slide-text.swap{animation:projswap .34s ease,projjitter 3.4s .36s infinite}
+@keyframes projswap{0%{opacity:.1;transform:translateY(7px)}100%{opacity:1;transform:translateY(0)}}
+.proj-dust i{position:absolute;bottom:-8px;border-radius:50%;background:rgba(90,74,20,.5);animation:projdust linear infinite}
+@keyframes projdust{from{transform:translateY(0)}to{transform:translateY(-320px)}}
+.proj-vignette{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at center,transparent 58%,rgba(40,30,4,.38) 100%)}
+.proj-controls{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:14px}
+.proj-btn{border:1px solid #3c5c46;background:#0a1a12;color:#e8f4e4;padding:10px 16px;border-radius:4px;font-weight:700;min-height:44px;cursor:pointer}
+.proj-btn:hover{border-color:#c9ab54;color:#e8d48a}
+.proj-hint{color:#5f7a64;font-family:var(--mono);font-size:11.5px;text-align:center;flex:1 1 200px}
+/* --- 4) Banco do morador --- */
+.bank-balance-bar{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline;background:#eef3e2;border:1px solid #b9c39a;border-radius:6px;padding:12px 16px;margin-bottom:16px;color:#22301f;font-size:14.5px}
+.bank-balance-bar strong{font-family:var(--mono);font-size:19px;color:#1d5c39}
+.bank-balance-bar span{color:#51614e;font-size:12.5px}
+.bank-card{border:1px solid var(--line);border-radius:6px;padding:18px;background:#fdfcf8;margin-top:16px}
+.bank-card h3{margin:0 0 6px;font-size:16.5px;color:#14231a;font-family:var(--serif)}
+.bank-card p{color:#46543f;line-height:1.6}
+.bank-balance-big{font-family:var(--mono);font-size:30px;font-weight:700;color:#1d5c39;margin:6px 0 2px}
+.bank-tx{border-top:1px dashed #cfc9a8;padding:10px 2px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.bank-tx .d{color:#22301f;font-size:14px}
+.bank-tx .d small{display:block;color:#7a7460;font-family:var(--mono);font-size:11.5px;margin-top:2px}
+.bank-tx .v{font-family:var(--mono);font-weight:700;font-size:15px;white-space:nowrap}
+.bank-tx .v.in{color:#1d5c39}.bank-tx .v.out{color:#a03d2d}
+.bank-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin-top:12px}
+.bank-form label{display:block;font-size:12.5px;font-weight:700;color:#46543f;margin-bottom:5px}
+.bank-form input,.bank-form select{width:100%;padding:10px 12px;border:1px solid #b3b49e;border-radius:4px;background:#fff;min-height:44px;font:inherit}
+.bank-form .full{grid-column:1/-1}
+.bank-msg{margin-top:12px;padding:10px 12px;border-radius:4px;font-size:13.5px;display:none}
+.bank-msg.ok{display:block;background:#e9f2e4;border:1px solid #b9d3a4;color:#2f6131}
+.bank-msg.err{display:block;background:#fbe9e4;border:1px solid #dfa294;color:#7e2a1a}
+.bank-rembill{display:flex;justify-content:space-between;gap:10px;align-items:center;border-top:1px dashed #cfc9a8;padding:9px 2px;font-size:14px;color:#22301f;flex-wrap:wrap}
+.bank-rembill button{border:1px solid #a03d2d;background:#fff;color:#a03d2d;padding:8px 12px;border-radius:4px;font-weight:700;min-height:40px;cursor:pointer}
+.receipt{border:1px solid #b9d3a4!important;background:#f2f7ec!important}
+.receipt::before{content:"COMPROVANTE · BANCO DO VALE S.A. · ECHO VALLEY";display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;color:#2f6131;margin-bottom:6px}
+/* --- 5) Fichas: cabeçalho, PV, modificadores, inventário --- */
+.ficha-head{display:flex;gap:16px;align-items:stretch;margin:0 0 18px;border:1.6px solid #8a927c;border-radius:6px;background:#f7f4e8;padding:14px;flex-wrap:wrap}
+.ficha-portrait{width:96px;min-height:118px;border:2px solid #4a5240;border-radius:4px;background:repeating-linear-gradient(45deg,#e9e4cd,#e9e4cd 8px,#e2dcc4 8px,#e2dcc4 16px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;color:#4a5240;text-align:center;padding:8px}
+.ficha-portrait .mono{font-family:var(--serif);font-weight:700;font-size:34px;line-height:1}
+.ficha-portrait small{font-family:var(--mono);font-size:9px;letter-spacing:.14em;text-transform:uppercase}
+.ficha-head-info{flex:1 1 260px;display:grid;gap:8px;align-content:start}
+.ficha-head-info .nm{font-family:var(--serif);font-size:22px;font-weight:700;color:#14231a;line-height:1.2}
+.ficha-head-info .cls{font-family:var(--mono);font-size:12px;letter-spacing:.1em;color:#7a5f14;text-transform:uppercase}
+.ficha-head-info label{font-size:12px;font-weight:700;color:#46543f;display:block;margin-bottom:4px}
+.ficha-head-info input{width:110px;padding:8px 10px;border:1px solid #b3b49e;border-radius:4px;background:#fff;min-height:40px;font:inherit}
+.attr-cell{position:relative}
+.attr-mod{display:block;margin-top:5px;font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:.08em;color:#1d5c39;background:#e9f2e4;border:1px solid #b9d3a4;border-radius:3px;padding:2px 6px;text-align:center}
+.pv-wrap{margin-top:12px}
+.pv-wrap .pv-top{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}
+.pv-wrap label{font-size:12px;font-weight:700;color:#46543f}
+.pv-wrap input{width:84px;padding:7px 9px;border:1px solid #b3b49e;border-radius:4px;background:#fff;min-height:38px;font:inherit}
+.pv-bar{height:14px;border:1.4px solid #4a5240;border-radius:7px;background:#e9e4cd;overflow:hidden;margin-top:6px}
+.pv-fill{height:100%;background:linear-gradient(90deg,#7fb069,#2f6131);transition:width .3s ease}
+.ficha-sec>h3{cursor:pointer}
+.ficha-sec>h3::after{content:"▾";float:right;color:#7a5f14;font-size:14px}
+.ficha-sec.collapsed>h3::after{content:"▸"}
+.ficha-sec.collapsed>*:not(h3){display:none!important}
+.inv-block{margin-top:22px;border:1.6px solid #8a927c;border-radius:6px;background:#fbf9f1;padding:16px}
+.inv-block h3{margin:0 0 4px;font-family:var(--serif);font-size:18px;color:#14231a}
+.inv-block h3 .n{font-family:var(--mono);font-size:11px;background:#14231a;color:#e8d48a;border-radius:3px;padding:2px 7px;margin-right:8px;letter-spacing:.1em}
+.inv-note{color:#5c6656;font-size:13px;line-height:1.55;margin:0 0 10px}
+.inv-row{display:flex;justify-content:space-between;gap:12px;border-top:1px dashed #b9bfa4;padding:9px 2px;flex-wrap:wrap}
+.inv-main strong{color:#14231a}
+.inv-main p{margin:2px 0 0;color:#46543f;font-size:13px;line-height:1.5}
+.inv-qtd{font-family:var(--mono);font-weight:700;color:#1d5c39}
+.inv-peso{font-family:var(--mono);font-size:11.5px;color:#7a7460;margin-left:8px}
+.inv-actions{display:flex;gap:6px}
+.inv-actions button{border:1px solid #b3b49e;background:#fff;padding:7px 11px;border-radius:4px;font-weight:700;min-height:38px;cursor:pointer}
+.inv-actions button.danger{border-color:#a03d2d;color:#a03d2d}
+.inv-empty{color:#7a7460;font-size:13.5px}
+.inv-form{display:grid;grid-template-columns:2fr .6fr 2fr 1.2fr auto;gap:8px;margin-top:14px}
+.inv-form input{padding:9px 10px;border:1px solid #b3b49e;border-radius:4px;background:#fff;min-height:42px;font:inherit;width:100%}
+.inv-form button{min-height:42px}
+@media (max-width:720px){.inv-form{grid-template-columns:1fr 1fr}}
+/* --- 6) Confirmação de formulário limpo --- */
+.form-cleared-note{background:#e9f2e4;border:1px solid #b9d3a4;color:#2f6131;padding:12px 14px;border-radius:6px;font-weight:700;margin-bottom:14px}
+@media (prefers-reduced-motion: reduce){
+  .proj-screen,.proj-slide-text,.proj-reel,.proj-dust i{animation:none!important}
+  .sig-writing.go{animation-duration:.01s}
+  .sig-pen.go{display:none}
+  .pv-fill{transition:none}
+}
